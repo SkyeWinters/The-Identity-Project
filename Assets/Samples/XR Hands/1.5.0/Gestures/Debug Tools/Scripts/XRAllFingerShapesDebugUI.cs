@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Sirenix.OdinInspector;
 using UnityEngine.XR.Hands.Gestures;
 
 namespace UnityEngine.XR.Hands.Samples.Gestures.DebugTools
@@ -43,6 +44,96 @@ namespace UnityEngine.XR.Hands.Samples.Gestures.DebugTools
                 m_XRFingerShapeDebugGraphs[i].SetFingerName(((XRHandFingerID)i).ToString());
         }
 
+        [Button]
+        public void PrintFingerPositions()
+        {
+            var subsystem = TryGetSubsystem();
+            if (subsystem == null)
+                return;
+
+            var hand = m_Handedness == Handedness.Left ? subsystem.leftHand : subsystem.rightHand;
+            for (var fingerIndex = (int)XRHandFingerID.Thumb;
+                 fingerIndex <= (int)XRHandFingerID.Little;
+                 ++fingerIndex)
+            {
+                m_XRFingerShapes[fingerIndex] = hand.CalculateFingerShape(
+                    (XRHandFingerID)fingerIndex, XRFingerShapeTypes.All);
+                
+                var fullCurl = m_XRFingerShapes[fingerIndex].TryGetFullCurl(out var x) ? x : -1;
+                var baseCurl = m_XRFingerShapes[fingerIndex].TryGetBaseCurl(out var y) ? y : -1;
+                var tipCurl = m_XRFingerShapes[fingerIndex].TryGetTipCurl(out var z) ? z : -1;
+                var pinch = m_XRFingerShapes[fingerIndex].TryGetPinch(out var a) ? a : -1;
+                var spread = m_XRFingerShapes[fingerIndex].TryGetSpread(out var b) ? b : -1;
+                Debug.Log($"Finger {fingerIndex}:\n" +
+                          $"Full Curl: {fullCurl}\n" +
+                          $"Base Curl: {baseCurl}\n" +
+                          $"Tip Curl: {tipCurl}\n" +
+                          $"Pinch: {pinch}\n" +
+                          $"Spread: {spread}");
+            }
+        }
+
+        [Button]
+        public void SaveFingerPositions(XRHandShape output)
+        {
+            var subsystem = TryGetSubsystem();
+            if (subsystem == null)
+                return;
+
+            var hand = m_Handedness == Handedness.Left ? subsystem.leftHand : subsystem.rightHand;
+            output.fingerShapeConditions = new List<XRFingerShapeCondition>();
+            
+            for (var fingerIndex = (int)XRHandFingerID.Thumb;
+                 fingerIndex <= (int)XRHandFingerID.Little;
+                 ++fingerIndex)
+            {
+                m_XRFingerShapes[fingerIndex] = hand.CalculateFingerShape(
+                    (XRHandFingerID)fingerIndex, XRFingerShapeTypes.All);
+                
+
+                var fingerTargets = new List<XRFingerShapeCondition.Target>();
+                if (m_XRFingerShapes[fingerIndex].TryGetFullCurl(out var fullCurl))
+                {
+                    fingerTargets.Add(CreateTarget(XRFingerShapeType.FullCurl, fullCurl));
+                }
+                if (m_XRFingerShapes[fingerIndex].TryGetBaseCurl(out var baseCurl))
+                {
+                    fingerTargets.Add(CreateTarget(XRFingerShapeType.BaseCurl, baseCurl));
+                }
+                if (m_XRFingerShapes[fingerIndex].TryGetTipCurl(out var tipCurl))
+                {
+                    fingerTargets.Add(CreateTarget(XRFingerShapeType.TipCurl, tipCurl));
+                }
+                if (m_XRFingerShapes[fingerIndex].TryGetPinch(out var pinch))
+                {
+                    fingerTargets.Add(CreateTarget(XRFingerShapeType.Pinch, pinch));
+                }
+                if (m_XRFingerShapes[fingerIndex].TryGetSpread(out var spread))
+                {
+                    fingerTargets.Add(CreateTarget(XRFingerShapeType.Spread, spread));
+                }
+                
+                var fingerShapeCondition = new XRFingerShapeCondition
+                {
+                    fingerID = (XRHandFingerID)fingerIndex,
+                    targets = fingerTargets.ToArray()
+                };
+                output.fingerShapeConditions.Add(fingerShapeCondition);
+            }
+        }
+
+        private XRFingerShapeCondition.Target CreateTarget(XRFingerShapeType type, float desired)
+        {
+            var target = new XRFingerShapeCondition.Target
+            {
+                shapeType = type,
+                desired = desired,
+                upperTolerance = 0.1f,
+                lowerTolerance = 0.1f
+            };
+            return target;
+        }
+        
         void Update()
         {
             var subsystem = TryGetSubsystem();
