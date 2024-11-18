@@ -18,12 +18,20 @@ namespace Dialogue
 
         [SerializeField] private DialogueProviderBase _dialogueProviderBase;
 
+        private bool _isDialogueActive;
         private bool _waitingForContinue;
         private int _optionSelectedIndex;
         
         [Button]
         public void StartInteraction(string interactionName)
         {
+            if (_isDialogueActive)
+            {
+                Debug.LogWarning("Dialogue already active");
+                return;
+            }
+            _isDialogueActive = true;
+            
             _dialogueProviderBase.StartInteraction(interactionName);
             OnStartDialogue?.Invoke(interactionName);
             StartCoroutine(StartNPCResponse(_dialogueProviderBase.GetDialogueLines()));
@@ -77,6 +85,7 @@ namespace Dialogue
         private void EndDialogue()
         {
             OnEndDialogue?.Invoke();
+            _isDialogueActive = false;
         }
     }
 }
