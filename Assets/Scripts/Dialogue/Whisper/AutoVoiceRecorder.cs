@@ -1,11 +1,10 @@
-﻿using System.Linq;
+﻿using System;
+using System.Linq;
 using UnityEngine;
-using UnityEngine.Serialization;
-using Whisper.Utils;
 
-namespace Whisper.Samples
+namespace Dialogue.Whisper
 {
-    public class VoiceActivation : MonoBehaviour
+    public class AutoVoiceRecorder : MonoBehaviour
     {
         [Tooltip("The sensitivity of the microphone")]
         [SerializeField] private float _silenceBeforeEnd = 2f; 
@@ -13,12 +12,16 @@ namespace Whisper.Samples
         [SerializeField] private float _speakingThreshold = 0.0005f;
         [Tooltip("The speech feature that is to be notified when speaking starts")]
         [SerializeField] private DialogueSpeechListenerFeature _speechListener;
-
+        [SerializeField] private AudioSource _audioSource;
+        
         private AudioClip _micClip;
         private bool _isSpeaking;
         private string _microphoneName;
+        private float _startTime;
+        
+        public Action<AudioClip> OnRecordStop;
 
-        private void Start()
+        private void OnEnable()
         {
             StartMic();
         }
@@ -46,17 +49,48 @@ namespace Whisper.Samples
             {
                 StartRecording();
             }
+            else if (volume < _speakingThreshold && _isSpeaking && Time.time - _startTime > _silenceBeforeEnd)
+            {
+                StopRecording();
+            }
         }
 
         private void StartRecording()
         {
-            _speechListener.StartRecord(StopRecording);
-            Debug.Log("Started recording");
+            _startTime = Time.time;
             _isSpeaking = true;
+            Debug.Log("Started recording");
         }
 
         private void StopRecording()
         {
+            var frequency = _micClip.frequency;
+            var timeLength = Time.time - (_startTime - 1);
+            var micPosition = Microphone.GetPosition(_microphoneName);
+            var endPosition = _micClip.samples;
+            var sampleLength = Mathf.RoundToInt(frequency * timeLength);
+            var samples = new float[micPosition];
+            var newClip = AudioClip.Create("RecordedClip", samples.Length, 1, frequency, false);
+            
+            if (sampleLength > micPosition)
+            {
+                _micClip.GetData(samples, 0);
+                var loopedBeginning = new float[sampleLength - micPosition];
+                _micClip.GetData(loopedBeginning, endPosition - loopedBeginning.Length);
+                newClip.SetData(loopedBeginning, 0);
+                newClip.SetData(samples, loopedBeginning.Length);
+            }
+            else
+            {
+                _micClip.GetData(samples, micPosition - sampleLength);
+                newClip.SetData(samples, 0);
+            }
+            
+            _audioSource.clip = newClip;
+            _audioSource.Play();
+            
+            OnRecordStop?.Invoke(newClip);
+            
             _isSpeaking = false;
             Debug.Log("Stopped recording");
             StartMic();
