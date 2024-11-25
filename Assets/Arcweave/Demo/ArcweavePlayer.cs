@@ -1,11 +1,16 @@
 ﻿using UnityEngine;
 using Arcweave.Project;
+using Dialogue;
+using System.Collections.Generic;
 
 namespace Arcweave
 {
     ///This is not required to utilize an arweave project but can be helpful for some projects as well as a learning example.
-    public class ArcweavePlayer : MonoBehaviour
+    public class ArcweavePlayer : DialogueProviderBase
     {
+        // create a dictionary full of Arcweave Project assets for each conversation
+        [SerializeField] Dictionary<string, ArcweaveProjectAsset> dialogue_projects;
+
         //Delegates for the events.
         public delegate void OnProjectStart(Project.Project project);
         public delegate void OnProjectFinish(Project.Project project);
@@ -17,9 +22,11 @@ namespace Arcweave
 
         public Arcweave.ArcweaveProjectAsset aw;
 
-        public bool autoStart = true;
+        public bool autoStart = false;
 
         private Element currentElement;
+
+        private List<DialogueLine> lines;
 
         //events that that UI (or otherwise) can subscribe to get notified and act accordingly.
         public event OnProjectStart onProjectStart;
@@ -53,6 +60,10 @@ namespace Arcweave
         ///Moves to the next/an element directly
         void Next(Element element) {
             currentElement = element;
+
+            // add the current element text to the list of lines
+            DialogueLine dialogueLine = new DialogueLine(); 
+            lines.Add(dialogueLine);
             currentElement.Visits++;
             if ( onElementEnter != null ) onElementEnter(element);
             var currentState = currentElement.GetOptions();
@@ -88,6 +99,44 @@ namespace Arcweave
             var element = aw.Project.ElementWithId(id);
             aw.Project.LoadVariables(variables);
             Next(element);
+        }
+
+        // Dialogue Provider Base methods
+        public override void StartInteraction(string interactionName)
+        {
+            // get the new interaction and clear the current queue of dialogue lines
+            aw = dialogue_projects[interactionName];
+            lines.Clear();
+
+            if (aw == null)
+            {
+                Debug.LogError("There is no Arcweave Project assigned to this conversation type");
+                return;
+            }
+
+            aw.Project.Initialize();
+            if (onProjectStart != null) onProjectStart(aw.Project);
+            Next(aw.Project.StartingElement);
+        }
+        public override bool HasMoreDialogue()
+        {
+            var currentState = currentElement.GetOptions();
+            return currentState.hasPaths;
+        }
+        public override List<DialogueLine> GetDialogueLines()
+        {
+         
+            Next(aw.Project.StartingElement);
+            return lines;
+        }
+        /*public override PlayerResponseOptions GetPlayerResponseOptions()
+        {
+
+        }*/
+        public override void SelectPlayerResponse(PlayerResponse response)
+        {
+            // depending on the conversation type, save the player's response to the input strings inside the conversation
+            //if (aw.Project)
         }
     }
 }
