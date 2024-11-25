@@ -6,6 +6,6 @@ namespace Dialogue
     [Serializable]
     public class PlayerResponseOptions
     {
-        public List<PlayerResponse> Responses;
+        public List<PlayerResponse> Responses = new(); 
     }
 }
