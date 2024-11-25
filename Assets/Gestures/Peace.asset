@@ -17,17 +17,17 @@ MonoBehaviour:
     m_Targets:
     - m_ShapeType: 0
       m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
+      m_LowerTolerance: 0.2
       m_Tolerance: 0
       m_Desired: 0.7381785
     - m_ShapeType: 1
       m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
+      m_LowerTolerance: 0.2
       m_Tolerance: 0
       m_Desired: 0.7884108
     - m_ShapeType: 2
       m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
+      m_LowerTolerance: 0.2
       m_Tolerance: 0
       m_Desired: 0.61854637
     - m_ShapeType: 4
@@ -59,7 +59,7 @@ MonoBehaviour:
       m_Desired: 0
     - m_ShapeType: 4
       m_UpperTolerance: 0.2
-      m_LowerTolerance: 0.2
+      m_LowerTolerance: 0.6
       m_Tolerance: 0
       m_Desired: 0.8
   - m_FingerID: 2
@@ -92,49 +92,14 @@ MonoBehaviour:
   - m_FingerID: 3
     m_Targets:
     - m_ShapeType: 0
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
+      m_UpperTolerance: 0.4
+      m_LowerTolerance: 0.2
       m_Tolerance: 0
-      m_Desired: 0.7331351
-    - m_ShapeType: 1
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
-      m_Tolerance: 0
-      m_Desired: 0.52591336
-    - m_ShapeType: 2
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
-      m_Tolerance: 0
-      m_Desired: 0.8513547
-    - m_ShapeType: 3
-      m_UpperTolerance: 0.25
-      m_LowerTolerance: 0.25
-      m_Tolerance: 0
-      m_Desired: 0.75
-    - m_ShapeType: 4
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
-      m_Tolerance: 0
-      m_Desired: 0
+      m_Desired: 0.6
   - m_FingerID: 4
     m_Targets:
     - m_ShapeType: 0
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
+      m_UpperTolerance: 0.4
+      m_LowerTolerance: 0.2
       m_Tolerance: 0
-      m_Desired: 0.7701483
-    - m_ShapeType: 1
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
-      m_Tolerance: 0
-      m_Desired: 0.65095645
-    - m_ShapeType: 2
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
-      m_Tolerance: 0
-      m_Desired: 0.84782636
-    - m_ShapeType: 3
-      m_UpperTolerance: 0.1
-      m_LowerTolerance: 0.1
-      m_Tolerance: 0
-      m_Desired: 0.0712893
+      m_Desired: 0.6
