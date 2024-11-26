@@ -30,6 +30,11 @@ namespace HandMechanics
             _startParent = transform.parent;
         }
 
+        private void OnEnable()
+        {
+            ResetPosition();
+        }
+
         protected override void OnGrab(InteractionArgs interactionArgs)
         {
             _rigidbody.constraints = RigidbodyConstraints.None;
@@ -54,13 +59,13 @@ namespace HandMechanics
         {
             yield return null;
             yield return null;
-            transform.parent = _startParent;
             action();
         }
 
         [Button]
         private void ResetPosition()
         {
+            transform.parent = _startParent;
             gameObject.SetActive(false);
             transform.localPosition = _startPosition;
             transform.localRotation = _startRotation;
