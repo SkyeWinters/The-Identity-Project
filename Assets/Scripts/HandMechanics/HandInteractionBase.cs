@@ -44,7 +44,7 @@ namespace HandMechanics
             }
         }
     
-        private void Update()
+        protected virtual void Update()
         {
             if (!_isBeingInteractedWith) return;
             OnUpdate(_interactionArgs);
