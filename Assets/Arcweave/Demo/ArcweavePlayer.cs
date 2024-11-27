@@ -20,13 +20,16 @@ namespace Arcweave
 
         public const string SAVE_KEY = "arcweave_save";
 
-        public Arcweave.ArcweaveProjectAsset aw;
+        private Arcweave.ArcweaveProjectAsset aw;
 
-        public bool autoStart = false;
+        private bool autoStart = false;
 
         private Element currentElement;
 
+        // lists for the dialogue sequences and player responses
         private List<DialogueLine> lines;
+        private PlayerResponseOptions responses;
+        private bool paused = false;
 
         //events that that UI (or otherwise) can subscribe to get notified and act accordingly.
         public event OnProjectStart onProjectStart;
@@ -41,6 +44,8 @@ namespace Arcweave
         //...
         public void PlayProject() {
 
+            // assign the current arcweave project we need to access (the type of conversation it is)
+            aw = dialogue_projects["choice"];
             if ( aw == null ) {
                 Debug.LogError("There is no Arcweave Project assigned in the inspector of Arcweave Player");
                 return;
@@ -48,6 +53,11 @@ namespace Arcweave
 
             aw.Project.Initialize();
             if ( onProjectStart != null ) onProjectStart(aw.Project);
+
+            // create new lists for the dialogue lines and responses
+            lines = new List<DialogueLine>();
+            responses = new PlayerResponseOptions();
+
             Next(aw.Project.StartingElement);
         }
 
@@ -62,15 +72,30 @@ namespace Arcweave
             currentElement = element;
 
             // add the current element text to the list of lines
-            DialogueLine dialogueLine = new DialogueLine(); 
+            DialogueLine dialogueLine = new DialogueLine();
+            dialogueLine.Text = element.RawContent;
+            GetSpeaker(dialogueLine);
             lines.Add(dialogueLine);
+
             currentElement.Visits++;
             if ( onElementEnter != null ) onElementEnter(element);
             var currentState = currentElement.GetOptions();
             if ( currentState.hasPaths ) {
                 if ( currentState.hasOptions ) {
                     if ( onElementOptions != null ) {
-                        onElementOptions(currentState, (index) => Next(currentState.Paths[index]));
+
+                        if (!paused)
+                        {
+                            Save();
+                            paused = true;
+                            return;
+                        }
+                        else
+                        {
+                            paused = false;
+                            onElementOptions(currentState, (index) => Next(currentState.Paths[index]));
+                        }
+                        
                     }
                     return;
                 }
@@ -129,14 +154,43 @@ namespace Arcweave
             Next(aw.Project.StartingElement);
             return lines;
         }
-        /*public override PlayerResponseOptions GetPlayerResponseOptions()
+        public override PlayerResponseOptions GetPlayerResponseOptions()
         {
+            int index = 0;
 
-        }*/
+            while(index < 3)
+            { 
+                PlayerResponse response = new PlayerResponse();
+                response.Text = currentElement.GetOptions().Paths[index].TargetElement.RawContent;
+                responses.Responses.Add(response);
+                index++;
+            }
+
+            return responses;
+            
+        }
         public override void SelectPlayerResponse(PlayerResponse response)
         {
             // depending on the conversation type, save the player's response to the input strings inside the conversation
-            //if (aw.Project)
+            aw.Project.SetVariable("input", response.Text);
+            Load();
+        }
+
+        private void GetSpeaker(DialogueLine line)
+        {
+            if (aw.Project.name == "choice")
+            {
+                line.Speaker = "Rory";
+            } else if (aw.Project.name == "keyword")
+            {
+                line.Speaker = "Jerald";
+            } else if (aw.Project.name == "speech" || aw.Project.name == "item")
+            {
+                line.Speaker = "Vik";
+            } else
+            {
+                line.Speaker = "Terry";
+            }
         }
     }
 }
