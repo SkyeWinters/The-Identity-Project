@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce372e11555dd74a9f16172c7054bf8, type: 3}
+  m_Name: speech
+  m_EditorClassIdentifier: 
+  importSource: 0
+  projectJsonFile: {fileID: 4900000, guid: b5435a33104ed9f4688f00dbdfc5ff02, type: 3}
+  userAPIKey: 
+  projectHash: 
+  <Project>k__BackingField:
+    <name>k__BackingField: 
+    <boards>k__BackingField: []
+    <components>k__BackingField: []
+    <Variables>k__BackingField: []
+    _startingElementId: 
+  references:
+    version: 2
+    RefIds: []

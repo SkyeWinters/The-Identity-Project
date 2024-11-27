@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections;
 using System.Collections.Generic;
+using Arcweave;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
@@ -16,7 +17,7 @@ namespace Dialogue
         public event Action<DialogueLine> OnShowDialogueLine;
         public event Action OnEndDialogue;
 
-        [SerializeField] private DialogueProviderBase _dialogueProviderBase;
+        [SerializeField] private ArcweavePlayer arcweavePlayer;
 
         private bool _isDialogueActive;
         private bool _waitingForContinue;
@@ -32,9 +33,9 @@ namespace Dialogue
             }
             _isDialogueActive = true;
             
-            _dialogueProviderBase.StartInteraction(interactionName);
+            arcweavePlayer.StartInteraction(interactionName);
             OnStartDialogue?.Invoke(interactionName);
-            StartCoroutine(StartNPCResponse(_dialogueProviderBase.GetDialogueLines()));
+            StartCoroutine(StartNPCResponse(arcweavePlayer.GetDialogueLines()));
         }
 
         [Button]
@@ -60,8 +61,8 @@ namespace Dialogue
             }
             OnEndNPCResponse?.Invoke();
             
-            if (_dialogueProviderBase.HasMoreDialogue()) 
-                StartCoroutine(StartPlayerResponse(_dialogueProviderBase.GetPlayerResponseOptions()));
+            if (arcweavePlayer.HasMoreDialogue()) 
+                StartCoroutine(StartPlayerResponse(arcweavePlayer.GetPlayerResponseOptions()));
             else
                 EndDialogue();
         }
@@ -76,10 +77,10 @@ namespace Dialogue
             OnStartPlayerResponse?.Invoke(playerResponses);
             _optionSelectedIndex = -1;
             yield return new WaitWhile(() => _optionSelectedIndex == -1);
-            _dialogueProviderBase.SelectPlayerResponse(playerResponses.Responses[_optionSelectedIndex]);
+            arcweavePlayer.SelectPlayerResponse(playerResponses.Responses[_optionSelectedIndex]);
             OnEndPlayerResponse?.Invoke(playerResponses.Responses[_optionSelectedIndex]);
             
-            StartCoroutine(StartNPCResponse(_dialogueProviderBase.GetDialogueLines()));
+            StartCoroutine(StartNPCResponse(arcweavePlayer.GetDialogueLines()));
         }
         
         private void EndDialogue()
