@@ -49,6 +49,17 @@ namespace Dialogue
         {
             _optionSelectedIndex = index;
         }
+        
+        public void SelectOption(string choice)
+        {
+            if (_optionSelectedIndex != -1) return;
+            
+            _optionSelectedIndex = arcweavePlayer.GetPlayerResponseOptions().Responses
+                .FindIndex(x => x.Text.Equals(choice, StringComparison.CurrentCultureIgnoreCase));
+
+            if (_optionSelectedIndex == -1) return;
+            SelectOption(_optionSelectedIndex);
+        }
 
         private IEnumerator StartNPCResponse(List<DialogueLine> dialogueLines)
         {
@@ -77,7 +88,7 @@ namespace Dialogue
             OnStartPlayerResponse?.Invoke(playerResponses);
             _optionSelectedIndex = -1;
             yield return new WaitWhile(() => _optionSelectedIndex == -1);
-            arcweavePlayer.SelectPlayerResponse(playerResponses.Responses[_optionSelectedIndex]);
+            arcweavePlayer.SelectPlayerResponse(_optionSelectedIndex);
             OnEndPlayerResponse?.Invoke(playerResponses.Responses[_optionSelectedIndex]);
             
             StartCoroutine(StartNPCResponse(arcweavePlayer.GetDialogueLines()));

@@ -20,7 +20,7 @@ namespace Dialogue
         
         protected override void OnShowDialogueLine(DialogueLine dialogueLine)
         {
-            _dialogueText.text = dialogueLine.Text;
+            _dialogueText.text = dialogueLine.Text.Replace("<p>", "").Replace("</p>", "").Split(":")[1].Trim();
         }
         
         protected override void OnEndNPCResponse()

@@ -19,7 +19,7 @@ namespace HandMechanics
         private Vector3 _startPosition;
         private Quaternion _startRotation;
         private Transform _startParent;
-        private bool _isBeingInteractedWith;
+        private bool _isBeingInteracted;
         
         private void Awake()
         {
@@ -42,7 +42,7 @@ namespace HandMechanics
             transform.parent = interactionArgs.Interactor.transform;
             transform.localPosition = _positionOffset;
             transform.localRotation = Quaternion.Euler(_rotationOffset);
-            _isBeingInteractedWith = true;
+            _isBeingInteracted = true;
         }
 
         protected override void OnUpdate(InteractionArgs interactionArgs)
@@ -55,13 +55,13 @@ namespace HandMechanics
         {
             ResetPosition();
             _rigidbody.constraints = RigidbodyConstraints.FreezeAll;
-            _isBeingInteractedWith = false;
+            _isBeingInteracted = false;
         }
 
         protected override void Update()
         {
             base.Update();
-            if (_isBeingInteractedWith) return;
+            if (_isBeingInteracted) return;
             ResetPosition();
         }
 

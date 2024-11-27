@@ -9,6 +9,6 @@ namespace Dialogue
         public abstract bool HasMoreDialogue();
         public abstract List<DialogueLine> GetDialogueLines();
         public abstract PlayerResponseOptions GetPlayerResponseOptions();
-        public abstract void SelectPlayerResponse(PlayerResponse response);
+        public abstract void SelectPlayerResponse(int response);
     }
 }

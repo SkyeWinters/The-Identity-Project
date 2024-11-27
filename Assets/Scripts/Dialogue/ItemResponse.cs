@@ -10,7 +10,8 @@ namespace Dialogue
         [SerializeField, ReadOnly] private bool _inRange;
         [SerializeField, ReadOnly] private bool _isFarEnoughAway;
         [SerializeField] private float _distanceFromPlayer;
-        [SerializeField] private UnityEvent _responseEvent;
+        [SerializeField] private string _response;
+        [SerializeField] private UnityEvent<string> _responseEvent;
         
         private Transform _mainCamera;
         private bool _isGrabbed;
@@ -29,7 +30,7 @@ namespace Dialogue
             
             if (!_inRange || !_isFarEnoughAway || _hasBeenFired) return;
             
-            _responseEvent.Invoke();
+            _responseEvent.Invoke(_response);
             _hasBeenFired = true;
         }
 
@@ -45,12 +46,18 @@ namespace Dialogue
             if (!other.CompareTag("ItemRadius")) return;
             
             _inRange = false;
+            _hasBeenFired = false;
         }
 
+        public void SetResponse(string response)
+        {
+            _response = response;
+        }
+        
         public void SetIsGrabbed(bool isGrabbed)
         {
             _isGrabbed = isGrabbed;
-            if (_isGrabbed) _hasBeenFired = false;
+            _hasBeenFired = false;
         }
 
         private bool IsFarEnoughAway()

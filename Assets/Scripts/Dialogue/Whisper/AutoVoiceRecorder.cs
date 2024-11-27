@@ -10,14 +10,16 @@ namespace Dialogue.Whisper
         [SerializeField] private float _silenceBeforeEnd = 2f; 
         [Tooltip("The volume threshold for detecting speech")]
         [SerializeField] private float _speakingThreshold = 0.0005f;
-        [Tooltip("The speech feature that is to be notified when speaking starts")]
-        [SerializeField] private DialogueSpeechListenerFeature _speechListener;
+
+        [Header("Debug")] 
+        [SerializeField] private bool _repeat;
         [SerializeField] private AudioSource _audioSource;
         
         private AudioClip _micClip;
         private bool _isSpeaking;
         private string _microphoneName;
         private float _startTime;
+        private bool _isOn;
         
         public Action<AudioClip> OnRecordStop;
 
@@ -26,6 +28,16 @@ namespace Dialogue.Whisper
             StartMic();
         }
 
+        public void TurnOn()
+        {
+            _isOn = true;
+        }
+
+        public void TurnOff()
+        {
+            _isOn = false;
+        }
+        
         private void StartMic()
         {
             if (Microphone.devices.Length > 0)
@@ -64,6 +76,8 @@ namespace Dialogue.Whisper
 
         private void StopRecording()
         {
+            if (!_isOn) return;
+            
             var frequency = _micClip.frequency;
             var timeLength = Time.time - (_startTime - 1);
             var micPosition = Microphone.GetPosition(_microphoneName);
@@ -86,8 +100,11 @@ namespace Dialogue.Whisper
                 newClip.SetData(samples, 0);
             }
             
-            _audioSource.clip = newClip;
-            _audioSource.Play();
+            if (_repeat)
+            {
+                _audioSource.clip = newClip;
+                _audioSource.Play();
+            }
             
             OnRecordStop?.Invoke(newClip);
             

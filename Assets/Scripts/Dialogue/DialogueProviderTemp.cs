@@ -59,11 +59,11 @@ namespace Dialogue
             }
         }
 
-        public override void SelectPlayerResponse(PlayerResponse response)
+        public override void SelectPlayerResponse(int response)
         {
             if (_state == State.Choice)
             {
-                _response = _responses[response];
+                //_response = _responses[response];
                 _state = State.Final;
             }
         }

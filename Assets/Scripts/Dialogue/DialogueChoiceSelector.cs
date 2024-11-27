@@ -15,5 +15,11 @@ namespace Dialogue
         {
             _dialogueManager.SelectOption(index);
         }
+
+        public void SelectChoice(string choice)
+        {
+            Debug.Log("Selecting: " + choice);
+            _dialogueManager.SelectOption(choice);
+        }
     }
 }
