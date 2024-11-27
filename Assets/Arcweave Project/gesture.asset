@@ -17,11 +17,3341 @@ MonoBehaviour:
   userAPIKey: 
   projectHash: 
   <Project>k__BackingField:
-    <name>k__BackingField: 
-    <boards>k__BackingField: []
+    <name>k__BackingField: Identity Project - Party on Coster Street
+    <boards>k__BackingField:
+    - rid: 3281971367584465394
+    - rid: 3281971367584465395
+    - rid: 3281971367584465396
+    - rid: 3281971367584465397
+    - rid: 3281971367584465398
     <components>k__BackingField: []
-    <Variables>k__BackingField: []
-    _startingElementId: 
+    <Variables>k__BackingField:
+    - rid: 3281971367584465399
+    - rid: 3281971367584465400
+    - rid: 3281971367584465401
+    - rid: 3281971367584465402
+    _startingElementId: 592dc3fe-c760-4ff4-a899-520a0e4a59b8
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3281971367584465394
+      type: {class: Board, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 14526448-1189-4c25-a29c-0e221fdff8e4
+        <Name>k__BackingField: Fancy Person in the Bathroom
+        <Nodes>k__BackingField:
+        - rid: 3281971367584465403
+        - rid: 3281971367584465404
+        - rid: 3281971367584465405
+        - rid: 3281971367584465406
+        - rid: 3281971367584465407
+        - rid: 3281971367584465408
+        - rid: 3281971367584465409
+        - rid: 3281971367584465410
+        - rid: 3281971367584465411
+        - rid: 3281971367584465412
+        - rid: 3281971367584465413
+        - rid: 3281971367584465414
+        - rid: 3281971367584465415
+        - rid: 3281971367584465416
+        - rid: 3281971367584465417
+        - rid: 3281971367584465418
+        - rid: 3281971367584465419
+        - rid: 3281971367584465420
+        - rid: 3281971367584465421
+        - rid: 3281971367584465422
+        - rid: 3281971367584465423
+        - rid: 3281971367584465424
+        - rid: 3281971367584465425
+        - rid: 3281971367584465426
+        - rid: 3281971367584465427
+        - rid: 3281971367584465428
+        <Notes>k__BackingField:
+        - <Pos>k__BackingField: {x: 18797, y: 18316}
+          <RawContent>k__BackingField: 
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 10717, y: 10717}
+          <RawContent>k__BackingField: <p>A gesture has been done and its value as
+            a string is stored input_gesture.</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 10345, y: 10252}
+          <RawContent>k__BackingField: <p>the code should change the value of input
+            here</p>
+          <ColorTheme>k__BackingField: default
+    - rid: 3281971367584465395
+      type: {class: Board, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1897cf8e-f15a-4e07-acac-7724ab230a74
+        <Name>k__BackingField: Bartender
+        <Nodes>k__BackingField:
+        - rid: 3281971367584465429
+        - rid: 3281971367584465430
+        - rid: 3281971367584465431
+        - rid: 3281971367584465432
+        - rid: 3281971367584465433
+        - rid: 3281971367584465434
+        - rid: 3281971367584465435
+        - rid: 3281971367584465436
+        - rid: 3281971367584465437
+        - rid: 3281971367584465438
+        - rid: 3281971367584465439
+        - rid: 3281971367584465440
+        - rid: 3281971367584465441
+        - rid: 3281971367584465442
+        - rid: 3281971367584465443
+        - rid: 3281971367584465444
+        - rid: 3281971367584465445
+        - rid: 3281971367584465446
+        - rid: 3281971367584465447
+        - rid: 3281971367584465448
+        - rid: 3281971367584465449
+        - rid: 3281971367584465450
+        - rid: 3281971367584465451
+        - rid: 3281971367584465452
+        - rid: 3281971367584465453
+        - rid: 3281971367584465454
+        <Notes>k__BackingField:
+        - <Pos>k__BackingField: {x: 10068, y: 10029}
+          <RawContent>k__BackingField: <p>This conversation assumes we receive the
+            input_keyword from audio source and parse it to a string mid-conversation.
+            </p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 10056, y: 10275}
+          <RawContent>k__BackingField: <p>the code should change the value of input
+            here</p>
+          <ColorTheme>k__BackingField: default
+    - rid: 3281971367584465396
+      type: {class: Board, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 3bc2e1a9-bc79-4ad9-9489-4ed758afaef0
+        <Name>k__BackingField: Flirty Person at the Bar
+        <Nodes>k__BackingField:
+        - rid: 3281971367584465455
+        - rid: 3281971367584465456
+        - rid: 3281971367584465457
+        - rid: 3281971367584465458
+        - rid: 3281971367584465459
+        - rid: 3281971367584465460
+        - rid: 3281971367584465461
+        - rid: 3281971367584465462
+        - rid: 3281971367584465463
+        - rid: 3281971367584465464
+        - rid: 3281971367584465465
+        - rid: 3281971367584465466
+        - rid: 3281971367584465467
+        - rid: 3281971367584465468
+        - rid: 3281971367584465469
+        - rid: 3281971367584465470
+        - rid: 3281971367584465471
+        - rid: 3281971367584465472
+        - rid: 3281971367584465473
+        - rid: 3281971367584465474
+        - rid: 3281971367584465475
+        - rid: 3281971367584465476
+        - rid: 3281971367584465477
+        - rid: 3281971367584465478
+        - rid: 3281971367584465479
+        - rid: 3281971367584465480
+        - rid: 3281971367584465481
+        - rid: 3281971367584465482
+        - rid: 3281971367584465483
+        - rid: 3281971367584465484
+        - rid: 3281971367584465485
+        - rid: 3281971367584465486
+        - rid: 3281971367584465487
+        - rid: 3281971367584465488
+        - rid: 3281971367584465489
+        - rid: 3281971367584465490
+        - rid: 3281971367584465491
+        - rid: 3281971367584465492
+        - rid: 3281971367584465493
+        - rid: 3281971367584465494
+        - rid: 3281971367584465495
+        - rid: 3281971367584465496
+        - rid: 3281971367584465497
+        - rid: 3281971367584465498
+        - rid: 3281971367584465499
+        - rid: 3281971367584465500
+        - rid: 3281971367584465501
+        - rid: 3281971367584465502
+        - rid: 3281971367584465503
+        - rid: 3281971367584465504
+        - rid: 3281971367584465505
+        - rid: 3281971367584465506
+        - rid: 3281971367584465507
+        - rid: 3281971367584465508
+        <Notes>k__BackingField:
+        - <Pos>k__BackingField: {x: 9465, y: 10704}
+          <RawContent>k__BackingField: <p>By this point, arcweave has a giant block
+            of text inside input_speech.</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 11114, y: 10807}
+          <RawContent>k__BackingField: <p>The name of the item is stored "input_item".</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 9144, y: 10348}
+          <RawContent>k__BackingField: <p>the code should change the value of input
+            here</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 10718, y: 10346}
+          <RawContent>k__BackingField: <p>the code should change the value of input
+            here</p>
+          <ColorTheme>k__BackingField: default
+    - rid: 3281971367584465397
+      type: {class: Board, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 630fdb8a-48d6-473e-9974-2460f7eb2b41
+        <Name>k__BackingField: Main Board
+        <Nodes>k__BackingField:
+        - rid: 3281971367584465509
+        - rid: 3281971367584465510
+        - rid: 3281971367584465511
+        - rid: 3281971367584465512
+        - rid: 3281971367584465513
+        - rid: 3281971367584465514
+        - rid: 3281971367584465515
+        - rid: 3281971367584465516
+        - rid: 3281971367584465517
+        - rid: 3281971367584465518
+        - rid: 3281971367584465519
+        - rid: 3281971367584465520
+        - rid: 3281971367584465521
+        - rid: 3281971367584465522
+        - rid: 3281971367584465523
+        - rid: 3281971367584465524
+        - rid: 3281971367584465525
+        - rid: 3281971367584465526
+        - rid: 3281971367584465527
+        - rid: 3281971367584465528
+        - rid: 3281971367584465529
+        - rid: 3281971367584465530
+        - rid: 3281971367584465531
+        - rid: 3281971367584465532
+        <Notes>k__BackingField:
+        - <Pos>k__BackingField: {x: 10852, y: 10495}
+          <RawContent>k__BackingField: <p>conversation_type will have different values
+            depending on where we are in the story. They indicate the following:</p><p>c
+            - select choice</p><p>kl - speak keyword listen</p><p>kr - speak keyword
+            received</p><p>sl - give a small speech listen</p><p>sr - give a small
+            speech received</p><p>gl - do a hand gesture listen</p><p>gr - do a hand
+            gesture received</p><p>il - present a with character an item listen</p><p>ir
+            - present a with character an item received</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 11183, y: 10446}
+          <RawContent>k__BackingField: <p>I hate that this has to be a switch case.
+            Maybe I should change it when I get into Unity?</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 11186, y: 10591}
+          <RawContent>k__BackingField: <p>Listen and received indicate the before
+            and after of input. </p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 9848, y: 10334}
+          <RawContent>k__BackingField: <p>Whenever we are taken to this node, we
+            should exit the Arcweave process and proceed with other elements of gameplay.</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 10493, y: 10195}
+          <RawContent>k__BackingField: <p>The Arcweave dialogue sequence should be
+            a process that is continually called on by Unity. Every time is it called
+            on, it should start at this Conversation Type node but with a different
+            value for conversation_type.</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 10038, y: 10479}
+          <RawContent>k__BackingField: <p>This sets exit to true which will kill
+            the arcweave dialogue process.</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 10317, y: 9984}
+          <RawContent>k__BackingField: <p>I DON'T THINK IM GOING TO USE THIS AT ALL
+            LOLLLL</p>
+          <ColorTheme>k__BackingField: default
+        - <Pos>k__BackingField: {x: 11426, y: 10231}
+          <RawContent>k__BackingField: <p>IT'S BEEN ABANDONED</p>
+          <ColorTheme>k__BackingField: default
+    - rid: 3281971367584465398
+      type: {class: Board, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f8e4cc18-5b71-48a8-a2d4-de8c406c2dcd
+        <Name>k__BackingField: Bouncer
+        <Nodes>k__BackingField:
+        - rid: 3281971367584465533
+        - rid: 3281971367584465534
+        - rid: 3281971367584465535
+        - rid: 3281971367584465536
+        - rid: 3281971367584465537
+        - rid: 3281971367584465538
+        - rid: 3281971367584465539
+        - rid: 3281971367584465540
+        - rid: 3281971367584465541
+        - rid: 3281971367584465542
+        - rid: 3281971367584465543
+        - rid: 3281971367584465544
+        - rid: 3281971367584465545
+        - rid: 3281971367584465546
+        - rid: 3281971367584465547
+        - rid: 3281971367584465548
+        - rid: 3281971367584465549
+        - rid: 3281971367584465550
+        - rid: 3281971367584465551
+        - rid: 3281971367584465552
+        - rid: 3281971367584465553
+        - rid: 3281971367584465554
+        - rid: 3281971367584465555
+        - rid: 3281971367584465556
+        - rid: 3281971367584465557
+        - rid: 3281971367584465558
+        - rid: 3281971367584465559
+        <Notes>k__BackingField:
+        - <Pos>k__BackingField: {x: 11403, y: 8842}
+          <RawContent>k__BackingField: <p>This conversation is paced a little differently
+            because remarks about their appearence are baked into the choice of dialogue
+            (plastic surgery conversation).</p>
+          <ColorTheme>k__BackingField: default
+    - rid: 3281971367584465399
+      type: {class: Variable, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Name>k__BackingField: conversation_type
+        valueSerialized: sc
+        _typeName: System.String
+        defaultValueSerialized: sc
+    - rid: 3281971367584465400
+      type: {class: Variable, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Name>k__BackingField: pause
+        valueSerialized: bFalse
+        _typeName: System.Boolean
+        defaultValueSerialized: bFalse
+    - rid: 3281971367584465401
+      type: {class: Variable, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Name>k__BackingField: exit
+        valueSerialized: bFalse
+        _typeName: System.Boolean
+        defaultValueSerialized: bFalse
+    - rid: 3281971367584465402
+      type: {class: Variable, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Name>k__BackingField: input
+        valueSerialized: sinput
+        _typeName: System.String
+        defaultValueSerialized: sinput
+    - rid: 3281971367584465403
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 592dc3fe-c760-4ff4-a899-520a0e4a59b8
+        <Pos>k__BackingField: {x: 10333, y: 10521}
+        <Title>k__BackingField: <p>Gesture Conversation Listen</p>
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) Hello.
+          Sorry you had to find me like this. I''m just really worried about how
+          I look. How do I look?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 9715c98d-a6e5-4424-af00-dce1b8bba9a5
+          <RawLabel>k__BackingField: <p>fancy</p><pre><code>input = "fancy"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465403
+          <Target>k__BackingField:
+            rid: 3281971367584465421
+        - <Id>k__BackingField: 9ae1c10f-277a-4868-b9da-c412f9194e07
+          <RawLabel>k__BackingField: <p>nervous</p><pre><code>input = "nervous"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465403
+          <Target>k__BackingField:
+            rid: 3281971367584465421
+        - <Id>k__BackingField: b3785fa7-5fb7-49e0-9e7c-9079e402b663
+          <RawLabel>k__BackingField: <p>bad</p><pre><code>input = "bad"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465403
+          <Target>k__BackingField:
+            rid: 3281971367584465421
+        - <Id>k__BackingField: 19f41c34-4196-4471-b7da-2935e306fa7c
+          <RawLabel>k__BackingField: <p>good</p><pre><code>input = "good"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465403
+          <Target>k__BackingField:
+            rid: 3281971367584465421
+    - rid: 3281971367584465404
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 04af9831-c8aa-46da-8995-edfd9d232416
+        <Pos>k__BackingField: {x: 11119, y: 10103}
+        <Title>k__BackingField: <p>Error</p>
+        <RawContent>k__BackingField: <p>Error</p>
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 8928565c-a542-445a-ba02-2e9fbace0628
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465404
+          <Target>k__BackingField:
+            rid: 3281971367584465422
+    - rid: 3281971367584465405
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 7b2edf0c-94cb-4853-a49d-bf79c95e74c3
+        <Pos>k__BackingField: {x: 10194, y: 9711}
+        <Title>k__BackingField: <p>Happiness</p>
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) Thank
+          you! I appreciate it.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: a816663f-47c9-450f-849e-d98fc5213473
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465405
+          <Target>k__BackingField:
+            rid: 3281971367584465409
+    - rid: 3281971367584465406
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 19e47585-35bc-4a7f-9b93-a4e2132e42b7
+        <Pos>k__BackingField: {x: 10559, y: 9707}
+        <Title>k__BackingField: <p>Anger</p>
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) How dare
+          you?? </p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: a7968983-bb2e-4a1a-b850-c03a26ef3d5d
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465406
+          <Target>k__BackingField:
+            rid: 3281971367584465410
+    - rid: 3281971367584465407
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 6a7041d0-8aaf-4032-92f4-c2085b437040
+        <Pos>k__BackingField: {x: 10921, y: 9705}
+        <Title>k__BackingField: <p>Fear</p>
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) Do I
+          really look nervous?? Oh no...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 91e163a6-27da-4701-8921-4ea9f05a0e8c
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465407
+          <Target>k__BackingField:
+            rid: 3281971367584465411
+    - rid: 3281971367584465408
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 5d80f0e5-7940-49ab-bba9-31fd138f953d
+        <Pos>k__BackingField: {x: 11299, y: 9699}
+        <Title>k__BackingField: <p>Disgust</p>
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) What??
+          I don''t look too fancy right? I hate looking like I''m trying too hard.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 4ea1a58a-abec-4e87-b565-35f82a6f7366
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465408
+          <Target>k__BackingField:
+            rid: 3281971367584465412
+    - rid: 3281971367584465409
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e1295e42-d571-44b7-aa0f-5c6379fc2c29
+        <Pos>k__BackingField: {x: 10184, y: 9540}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) You have
+          a very kind soul.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 80511cc1-6d11-4069-9fe3-bafd16ed4346
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465409
+          <Target>k__BackingField:
+            rid: 3281971367584465413
+    - rid: 3281971367584465410
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: b9526cd8-55a0-4e61-9f0c-39116007ba37
+        <Pos>k__BackingField: {x: 10550, y: 9536}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) I can''t
+          believe you would say that to me. You are so mean.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 78e4eb4e-594d-4b57-ac38-be8fa878f85b
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465410
+          <Target>k__BackingField:
+            rid: 3281971367584465414
+    - rid: 3281971367584465411
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 5ef19374-e3ee-48eb-a54e-36016976d3ba
+        <Pos>k__BackingField: {x: 10911, y: 9534}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) How do
+          I get rid of that? You look like a confident person.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 7b044646-c510-4acd-be56-e73f35d44c2e
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465411
+          <Target>k__BackingField:
+            rid: 3281971367584465415
+    - rid: 3281971367584465412
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 6eed6d5f-38ee-4691-b62e-f731fdbee6eb
+        <Pos>k__BackingField: {x: 11288, y: 9528}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) You seem
+          genuine, and I know you were probably trying to be nice, but still...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 8b333bcc-332f-4d66-a1ed-8cc90f15f174
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465412
+          <Target>k__BackingField:
+            rid: 3281971367584465416
+    - rid: 3281971367584465413
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c5c321e4-7010-4179-9a83-1554bb4f27c1
+        <Pos>k__BackingField: {x: 10175, y: 9358}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) You look
+          very friendly, so I knew it would be good to ask you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: eb60dd8b-9c4d-4de6-976e-64a5e647a047
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465413
+          <Target>k__BackingField:
+            rid: 3281971367584465417
+    - rid: 3281971367584465414
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 5efeb8d9-28c6-420b-8b02-db9bf5c4091a
+        <Pos>k__BackingField: {x: 10541, y: 9354}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language)  Well,
+          at least I don''t look as bad as you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: cd857e6f-dad2-44de-84c8-ab2b80717ed6
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465414
+          <Target>k__BackingField:
+            rid: 3281971367584465418
+    - rid: 3281971367584465415
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 937f9fb0-7e05-4147-bba1-5bd57d6834cb
+        <Pos>k__BackingField: {x: 10902, y: 9352}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) I mean,
+          your whole body just exudes coolness.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 707a77b1-8e12-4e62-9f9f-1401ab12e2a6
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465415
+          <Target>k__BackingField:
+            rid: 3281971367584465419
+    - rid: 3281971367584465416
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 865b7cbc-e089-4543-ad5b-c501f382678f
+        <Pos>k__BackingField: {x: 11279, y: 9346}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) Whatever.
+          You look fancy too, I guess.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 4d2cbcf9-c4e0-4a77-a78e-04e7135a9830
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465416
+          <Target>k__BackingField:
+            rid: 3281971367584465420
+    - rid: 3281971367584465417
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: b578ae17-f300-4971-b022-5f7578dc9160
+        <Pos>k__BackingField: {x: 10167, y: 9175}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) You should
+          be going now. Thank you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 51779fe8-d0a8-46c3-acc8-0d047c672d84
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465417
+          <Target>k__BackingField:
+            rid: 3281971367584465423
+    - rid: 3281971367584465418
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 5a8c4eee-04cf-47e2-82cd-0d0060ce28f5
+        <Pos>k__BackingField: {x: 10534, y: 9171}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) Leave
+          me now.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 60804ed7-f6a7-46d2-865d-699c1bdc2c8b
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465418
+          <Target>k__BackingField:
+            rid: 3281971367584465423
+    - rid: 3281971367584465419
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 5d090281-feb5-4409-9d13-e2c63ff640c9
+        <Pos>k__BackingField: {x: 10894, y: 9169}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) Nevermind.
+          You can go now. I have to fix this.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 9d9734b0-887e-4e8b-a6ce-fc98259506d9
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465419
+          <Target>k__BackingField:
+            rid: 3281971367584465423
+    - rid: 3281971367584465420
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 76c106cf-9dac-4ee0-b999-3cf7f81e2958
+        <Pos>k__BackingField: {x: 11272, y: 9162}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Terry: (In American sign language) It is
+          what it is. I can''t change clothes now. That''s all. Goodbye. Thank you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: moss
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 9518e99c-e69d-4710-aed9-85af335dfd9b
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465420
+          <Target>k__BackingField:
+            rid: 3281971367584465423
+    - rid: 3281971367584465421
+      type: {class: Branch, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 821fd842-1fc6-4fee-a929-f6ecc22534e9
+        <Pos>k__BackingField: {x: 10704, y: 9922}
+        <Conditions>k__BackingField:
+        - rid: 3281971367584465424
+        - rid: 3281971367584465425
+        - rid: 3281971367584465426
+        - rid: 3281971367584465427
+        - rid: 3281971367584465428
+        <colorTheme>k__BackingField: default
+    - rid: 3281971367584465422
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 81a97bbd-9556-4636-9a6c-f89ad2831ad3
+        <Pos>k__BackingField: {x: 11481, y: 10121}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465423
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 897909a2-dace-4d53-8545-1dc1c84503c6
+        <Pos>k__BackingField: {x: 10761, y: 8978}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465424
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 47334edb-99d4-43bf-a225-5d6197fcd399
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "good"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: a93532ff-8b46-4823-b961-c22e9c5b2960
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465424
+          <Target>k__BackingField:
+            rid: 3281971367584465405
+    - rid: 3281971367584465425
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: b4a036ea-f11d-4ae2-adec-ac335f2be6a6
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "bad"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: b1729e22-c28e-488e-a782-5b5ad8759fdb
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465425
+          <Target>k__BackingField:
+            rid: 3281971367584465406
+    - rid: 3281971367584465426
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 17c85a4a-39d8-4a15-8539-6586969ca9d2
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "nervous"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 374831be-9fab-40f6-ad63-4e112c7ee9bd
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465426
+          <Target>k__BackingField:
+            rid: 3281971367584465407
+    - rid: 3281971367584465427
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c8d24b52-d09c-4f28-b3ea-b1dd0d976435
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "fancy"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 6ed8aab2-2d96-493f-b122-e803979c88d7
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465427
+          <Target>k__BackingField:
+            rid: 3281971367584465408
+    - rid: 3281971367584465428
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c47d7262-1939-4151-985f-3c3c5d0ae6f3
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: 
+        <Output>k__BackingField:
+          <Id>k__BackingField: 646c5fae-6651-483d-9a0a-7d874f30c9f4
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465428
+          <Target>k__BackingField:
+            rid: 3281971367584465404
+    - rid: 3281971367584465429
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 58172f76-a73e-4656-b66d-3e8d396831a7
+        <Pos>k__BackingField: {x: 10201, y: 9661}
+        <Title>k__BackingField: <p>Disgust</p>
+        <RawContent>k__BackingField: '<p>Jerald: Y-you like bananas??</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 46dbd61f-4e38-4959-9d98-544e833a1b9d
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465429
+          <Target>k__BackingField:
+            rid: 3281971367584465432
+    - rid: 3281971367584465430
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 07a69b5b-d6ea-4556-89ed-d99897495c61
+        <Pos>k__BackingField: {x: 10218, y: 10578}
+        <Title>k__BackingField: <p>Keyword Conversation Listen</p>
+        <RawContent>k__BackingField: '<p>Jerald: H-hey there. Umm, sorry. <em>Ahem</em>-
+          What-what can I get you?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 60586436-9600-4685-b409-9aacd400cb88
+          <RawLabel>k__BackingField: <p>deadly chocolate fizz</p><pre><code>input
+            = "deadly chocolate fizz"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465430
+          <Target>k__BackingField:
+            rid: 3281971367584465447
+        - <Id>k__BackingField: cd46b93c-bd9e-44fe-b2d9-d5d03fc4bbee
+          <RawLabel>k__BackingField: <p>red hot margarita</p><pre><code>input = "red
+            hot margarita"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465430
+          <Target>k__BackingField:
+            rid: 3281971367584465447
+        - <Id>k__BackingField: de963ab4-0a47-4a78-9693-a6369e7f4099
+          <RawLabel>k__BackingField: <p>banana buzz</p><pre><code>input = "banana
+            buzz"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465430
+          <Target>k__BackingField:
+            rid: 3281971367584465447
+        - <Id>k__BackingField: 638b9615-955a-4bc3-b049-a7d4ee176489
+          <RawLabel>k__BackingField: <p>golden lemon lime</p><pre><code>input = "golden
+            lemon lime"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465430
+          <Target>k__BackingField:
+            rid: 3281971367584465447
+    - rid: 3281971367584465431
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c019a1e8-7fac-45d8-8a41-84be2f2f814d
+        <Pos>k__BackingField: {x: 11005, y: 9991}
+        <Title>k__BackingField: <p>Error</p>
+        <RawContent>k__BackingField: '<p>Jerald: Sorry, I didn''t catch that.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 75b3765f-e1ba-4599-82f1-172831908323
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465431
+          <Target>k__BackingField:
+            rid: 3281971367584465448
+    - rid: 3281971367584465432
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 84abfc05-a40a-404f-9fa9-7b440865a8f1
+        <Pos>k__BackingField: {x: 10186, y: 9499}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: Hm. You must be a very brave person
+          to order banana flavored alcohol.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 1a355208-b186-416f-9b77-d9cda10f62b7
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465432
+          <Target>k__BackingField:
+            rid: 3281971367584465433
+    - rid: 3281971367584465433
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e18fc418-970c-4eda-bdc9-693e29f566aa
+        <Pos>k__BackingField: {x: 10192, y: 9308}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: Either that or just foolish. Y-you
+          kind of look it, too. What, looking like that. Nevermind...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 353e287c-3ae2-4877-9b4d-d4b8ae07e07a
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465433
+          <Target>k__BackingField:
+            rid: 3281971367584465434
+    - rid: 3281971367584465434
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 393eee72-5d1f-4a84-9b39-a7a38f7c93ce
+        <Pos>k__BackingField: {x: 10191, y: 9125}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: I-I''ll get that right out for you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 73bf4ee7-4a3c-4e85-9cc1-6d1719fda561
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465434
+          <Target>k__BackingField:
+            rid: 3281971367584465449
+    - rid: 3281971367584465435
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8c60daa5-5696-4f47-b18e-e496bdd7ff4e
+        <Pos>k__BackingField: {x: 10563, y: 9666}
+        <Title>k__BackingField: <p>Happiness</p>
+        <RawContent>k__BackingField: '<p>Jerald: Oh, that one is so nice...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 88b0f785-025e-4ab0-9888-a9cf9fc14c9e
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465435
+          <Target>k__BackingField:
+            rid: 3281971367584465436
+    - rid: 3281971367584465436
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f20c6ac7-64fe-44c2-a934-fa7ba6be92b1
+        <Pos>k__BackingField: {x: 10552, y: 9475}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: J-just so peaceful and sweet. Is
+          that what you''re like? Maybe you just want something nice in all this
+          loudness of the party?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 012d56b7-6ba8-4330-8200-0eead2abe770
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465436
+          <Target>k__BackingField:
+            rid: 3281971367584465437
+    - rid: 3281971367584465437
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1e929bd3-77a9-4804-ab0d-638880a7d585
+        <Pos>k__BackingField: {x: 10561, y: 9293}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: ...I don''t know. You kind of scare
+          me, though, You look um- W-well- Hehe...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: cc057a10-251b-4407-9204-a5af01bbdec2
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465437
+          <Target>k__BackingField:
+            rid: 3281971367584465438
+    - rid: 3281971367584465438
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 283bb77b-9cf5-4c6c-b95a-2efa598e6537
+        <Pos>k__BackingField: {x: 10557, y: 9126}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: I-I''ll get that right out for you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 1f6fa444-52ec-4f05-877a-ace6242da0da
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465438
+          <Target>k__BackingField:
+            rid: 3281971367584465449
+    - rid: 3281971367584465439
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e4483620-a52f-4cb3-9cc9-6e320723944f
+        <Pos>k__BackingField: {x: 10922, y: 9655}
+        <Title>k__BackingField: <p>Fear</p>
+        <RawContent>k__BackingField: '<p>Jerald: O-oh the deadly one, huh?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: a0796333-4f83-4441-adab-6a1430cb6ca8
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465439
+          <Target>k__BackingField:
+            rid: 3281971367584465440
+    - rid: 3281971367584465440
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 6c018386-b6a1-4eff-be78-7bd218caf674
+        <Pos>k__BackingField: {x: 10913, y: 9475}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: Anyone who orders that rattles me
+          a little. Y-you like death or somethin''...?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 524ae7a5-7e19-4fd9-8357-40bf7610bb4b
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465440
+          <Target>k__BackingField:
+            rid: 3281971367584465441
+    - rid: 3281971367584465441
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: a19329d6-daa7-4145-a407-e4e38738c9e5
+        <Pos>k__BackingField: {x: 10910, y: 9307}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: Y-you just- You just kind of look
+          intimidating is all.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 054b1557-f538-4d24-9821-d570851f1f88
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465441
+          <Target>k__BackingField:
+            rid: 3281971367584465442
+    - rid: 3281971367584465442
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8fced9c1-7144-461a-93e0-c7ee6a47f02e
+        <Pos>k__BackingField: {x: 10907, y: 9124}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: I-I''ll get that right out for you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 888c4dde-c1cc-4d10-aea0-4b7278ea8563
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465442
+          <Target>k__BackingField:
+            rid: 3281971367584465449
+    - rid: 3281971367584465443
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c3950edf-6903-4600-8d11-3d9ab187e272
+        <Pos>k__BackingField: {x: 11272, y: 9647}
+        <Title>k__BackingField: <p>Anger</p>
+        <RawContent>k__BackingField: '<p>Jerald: I have made one too many of those
+          today.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: bc4988fd-0292-4bdb-8b5d-f441781fca3a
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465443
+          <Target>k__BackingField:
+            rid: 3281971367584465444
+    - rid: 3281971367584465444
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e933c914-dbee-43c2-8836-96253d2822c8
+        <Pos>k__BackingField: {x: 11261, y: 9482}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: You either want attention or are
+          just addicted to adrenaline to want something that spicy.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 13b1e2b8-ea68-41ca-81a0-9bd88867cc98
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465444
+          <Target>k__BackingField:
+            rid: 3281971367584465445
+    - rid: 3281971367584465445
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 69e0580d-fac6-491e-ac25-207c87bff459
+        <Pos>k__BackingField: {x: 11268, y: 9290}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: You certainly look like it. I-I
+          mean uh-</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 5e957699-7c4b-49af-b3a7-e72e09a09747
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465445
+          <Target>k__BackingField:
+            rid: 3281971367584465446
+    - rid: 3281971367584465446
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 0d67c04b-02fe-4901-a5cf-6f9012dfbced
+        <Pos>k__BackingField: {x: 11265, y: 9107}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Jerald: I-I''ll get that right out for you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 0818dcba-cc4e-4dfc-9d03-45001dae8c72
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465446
+          <Target>k__BackingField:
+            rid: 3281971367584465449
+    - rid: 3281971367584465447
+      type: {class: Branch, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8cfb054b-1a11-443d-bec8-6753fe9cd950
+        <Pos>k__BackingField: {x: 10516, y: 9845}
+        <Conditions>k__BackingField:
+        - rid: 3281971367584465450
+        - rid: 3281971367584465451
+        - rid: 3281971367584465452
+        - rid: 3281971367584465453
+        - rid: 3281971367584465454
+        <colorTheme>k__BackingField: default
+    - rid: 3281971367584465448
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8d552022-2d50-40a1-9bb3-c1a8ce89605e
+        <Pos>k__BackingField: {x: 11363, y: 10024}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465449
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 5f344809-92e2-4ab4-b58c-597487b5875f
+        <Pos>k__BackingField: {x: 10729, y: 8932}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465450
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: a1da93a1-349e-4991-9348-ae184a723a12
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "banana buzz"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 90c69179-2eb3-4096-a684-8f5639e40580
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465450
+          <Target>k__BackingField:
+            rid: 3281971367584465429
+    - rid: 3281971367584465451
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 798c3d39-a1d9-4aef-bdda-650fb684a52f
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "golden lemon lime"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: b2daa97d-89ab-4923-bc23-f62c6093b64e
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465451
+          <Target>k__BackingField:
+            rid: 3281971367584465435
+    - rid: 3281971367584465452
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 0829cf82-3c30-4a68-a8c3-c00ebf87ac80
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "deadly chocolate fizz"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 84b2dba3-b7e7-439b-a503-544deb061281
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465452
+          <Target>k__BackingField:
+            rid: 3281971367584465439
+    - rid: 3281971367584465453
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 0490512b-d793-45cd-8e2b-6b0b4e5f7e91
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "red hot margarita"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: d4dc983c-1120-4c14-b986-1c6b2ecbab51
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465453
+          <Target>k__BackingField:
+            rid: 3281971367584465443
+    - rid: 3281971367584465454
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 69dd8347-27c7-47ad-8512-ccfb023accad
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: 
+        <Output>k__BackingField:
+          <Id>k__BackingField: 3aa5b711-4dfd-4600-b645-bbfb9053ee81
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465454
+          <Target>k__BackingField:
+            rid: 3281971367584465431
+    - rid: 3281971367584465455
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 0d10ed56-d13c-4b06-ba07-511fde6924c6
+        <Pos>k__BackingField: {x: 9021, y: 10516}
+        <Title>k__BackingField: <p>Speech Conversation Listen</p>
+        <RawContent>k__BackingField: '<p>Vik: Hey, sugar. You are quite beautiful.
+          You feel like chatting with lil'' ol'' me? I can make it worth your while.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 7a18e5dc-340e-4313-86df-73009b5cec31
+          <RawLabel>k__BackingField: <p>go</p><pre><code>input = "go"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465455
+          <Target>k__BackingField:
+            rid: 3281971367584465494
+        - <Id>k__BackingField: 576f98b9-e219-4dd7-8462-eb1a14b52753
+          <RawLabel>k__BackingField: <p>asshole</p><pre><code>input = "asshole"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465455
+          <Target>k__BackingField:
+            rid: 3281971367584465494
+        - <Id>k__BackingField: 81002c08-9dda-4c53-b7aa-14df742ecc5e
+          <RawLabel>k__BackingField: <p>never</p><pre><code>input = "never"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465455
+          <Target>k__BackingField:
+            rid: 3281971367584465494
+        - <Id>k__BackingField: c96810b8-ba3e-445a-94c0-e10c1f83136c
+          <RawLabel>k__BackingField: <p>gorgeous</p><pre><code>input = "gorgeous"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465455
+          <Target>k__BackingField:
+            rid: 3281971367584465494
+    - rid: 3281971367584465456
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: ccaf3e43-58c9-4f46-9a71-27cbb60efcd5
+        <Pos>k__BackingField: {x: 11092, y: 10639}
+        <Title>k__BackingField: <p>Item-Prompt Conversation Listen</p>
+        <RawContent>k__BackingField: '<p>Vik: Hey, just, forget about everything
+          else for now, and...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 6d527220-2007-4c1b-9b23-8c53cd8f5a79
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465456
+          <Target>k__BackingField:
+            rid: 3281971367584465457
+    - rid: 3281971367584465457
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c5343256-6897-4d63-bc99-6578530b8684
+        <Pos>k__BackingField: {x: 10830, y: 10452}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Can you bring me a drink? Whatever
+          you got is great.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 32b10adf-2798-4af7-b9eb-138ffbce1dce
+          <RawLabel>k__BackingField: <p>deadly chocolate fizz</p><pre><code>input
+            = "deadly chocolate fizz"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465457
+          <Target>k__BackingField:
+            rid: 3281971367584465493
+        - <Id>k__BackingField: a02a48fc-51a8-4fa5-8f7a-c1c3c8bad7d3
+          <RawLabel>k__BackingField: <p>banana buzz</p><pre><code>input = "banana
+            buzz"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465457
+          <Target>k__BackingField:
+            rid: 3281971367584465493
+        - <Id>k__BackingField: 77e849c3-5630-4f3c-85ab-979746ab67d7
+          <RawLabel>k__BackingField: <p>golden lemon lime</p><pre><code>input = "golden
+            lemon lime"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465457
+          <Target>k__BackingField:
+            rid: 3281971367584465493
+        - <Id>k__BackingField: 4c31afd4-02fa-462e-8fd6-b9ee61767750
+          <RawLabel>k__BackingField: <p>red hot margarita</p><pre><code>input = "red
+            hot margarita"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465457
+          <Target>k__BackingField:
+            rid: 3281971367584465493
+    - rid: 3281971367584465458
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 0ae64235-7539-429d-b18b-1b1efc5654e4
+        <Pos>k__BackingField: {x: 6035, y: 5494}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: 
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField: []
+    - rid: 3281971367584465459
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 714c0ff9-7ad0-46da-be8a-d7f80497d028
+        <Pos>k__BackingField: {x: 10651, y: 9684}
+        <Title>k__BackingField: <p>Happiness</p>
+        <RawContent>k__BackingField: '<p>Vik: Banana is my absolute favorite. How
+          did you know?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: d2bcea61-1665-43aa-8cc4-4c7eee4a87f9
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465459
+          <Target>k__BackingField:
+            rid: 3281971367584465464
+    - rid: 3281971367584465460
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 27e71a12-8ec1-429d-8299-469ec888005a
+        <Pos>k__BackingField: {x: 11032, y: 9682}
+        <Title>k__BackingField: <p>Anger</p>
+        <RawContent>k__BackingField: '<p>Vik: Ok, sure, give me the most boring drink
+          they have, then. <em>Scoffs</em></p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: ab4db5fc-78dc-4fa6-8d21-29167b82709d
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465460
+          <Target>k__BackingField:
+            rid: 3281971367584465467
+    - rid: 3281971367584465461
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: fda81daf-3379-494b-a301-b69844f74844
+        <Pos>k__BackingField: {x: 11402, y: 9680}
+        <Title>k__BackingField: <p>Disgust</p>
+        <RawContent>k__BackingField: '<p>Vik: Ugh, I hate chocolate.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 6d9d2792-a992-4f54-9d10-83d6e373f713
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465461
+          <Target>k__BackingField:
+            rid: 3281971367584465470
+    - rid: 3281971367584465462
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 6b6edada-b948-4eb9-84d5-0bc15239f107
+        <Pos>k__BackingField: {x: 11752, y: 9680}
+        <Title>k__BackingField: <p>Fear</p>
+        <RawContent>k__BackingField: '<p>Vik: You tryin'' to kill me with this, darling??</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: c10f8284-3b36-44e2-9633-bb0bb475f1c5
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465462
+          <Target>k__BackingField:
+            rid: 3281971367584465473
+    - rid: 3281971367584465463
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c6aaf27f-1e11-4b03-8499-e5b369b6e26b
+        <Pos>k__BackingField: {x: 11571, y: 10161}
+        <Title>k__BackingField: <p>Error</p>
+        <RawContent>k__BackingField: <p>Error</p>
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: bb69c1b2-7421-4dde-b49a-06e4d4ece5b4
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465463
+          <Target>k__BackingField:
+            rid: 3281971367584465496
+    - rid: 3281971367584465464
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 7d0ce4ab-45f3-47d1-bd25-a77c5c5159ea
+        <Pos>k__BackingField: {x: 10653, y: 9527}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: You are just one of those nice people,
+          you know?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: ed1a0048-2b54-4e0f-8749-c758b3e5fc5d
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465464
+          <Target>k__BackingField:
+            rid: 3281971367584465465
+    - rid: 3281971367584465465
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 9ef174f7-7bc3-40b0-b9a5-e4d2dd098b55
+        <Pos>k__BackingField: {x: 10643, y: 9354}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: You look so considerate too. With all
+          that get-up.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: ce3be172-d7ef-40bd-8564-a367baba1ba2
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465465
+          <Target>k__BackingField:
+            rid: 3281971367584465466
+    - rid: 3281971367584465466
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e59fc753-5eac-44e2-8e9e-fba8f235abce
+        <Pos>k__BackingField: {x: 10655, y: 9182}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Nevermind, on your way now, sexy.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 4d5c0f4d-a8e8-43eb-82e2-f42130fdfb9b
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465466
+          <Target>k__BackingField:
+            rid: 3281971367584465495
+    - rid: 3281971367584465467
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8ae330b3-7011-4f7e-84a5-8b7f0cdd1dd4
+        <Pos>k__BackingField: {x: 11023, y: 9515}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Your personality is ugly if you''re
+          truly giving me this as a gift.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 2b331899-35da-4661-a8ad-09f44c723ef3
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465467
+          <Target>k__BackingField:
+            rid: 3281971367584465468
+    - rid: 3281971367584465468
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f6d9ac61-6aa4-4af7-84d2-0ed6f024e0d5
+        <Pos>k__BackingField: {x: 11014, y: 9342}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: It''s a shame. I really thought you
+          were pretty on the outside... <em>sighs</em></p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 8a6e5aab-e2a6-42b4-8248-f60448e73759
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465468
+          <Target>k__BackingField:
+            rid: 3281971367584465469
+    - rid: 3281971367584465469
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 75ce309f-6cb0-4905-a39a-3cded5381e36
+        <Pos>k__BackingField: {x: 11025, y: 9169}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Nevermind, on your way now, sexy.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: bacadd8f-06c7-40f9-99db-a00edf1891c2
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465469
+          <Target>k__BackingField:
+            rid: 3281971367584465495
+    - rid: 3281971367584465470
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: ae214450-b261-4868-a85b-484dc1bad0fc
+        <Pos>k__BackingField: {x: 11397, y: 9510}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Do you like chocolate?? No, don''t
+          answer that. I feel like I know already.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: cbee06fe-594a-4d38-9a4f-a4f1e23c62d3
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465470
+          <Target>k__BackingField:
+            rid: 3281971367584465471
+    - rid: 3281971367584465471
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 0ce3393d-d35f-44c8-944b-fc713b85b34e
+        <Pos>k__BackingField: {x: 11389, y: 9338}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: A drink this gross shouldn''t go anywhere
+          near your lovely lips. Or mine for that matter.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 1add8e21-1ae2-43b1-b7d9-34115ebd2021
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465471
+          <Target>k__BackingField:
+            rid: 3281971367584465472
+    - rid: 3281971367584465472
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: d2d520e3-a52d-4532-8078-bcfbddcfb827
+        <Pos>k__BackingField: {x: 11400, y: 9168}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Nevermind, on your way now, sexy.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 971f0e03-6d04-488e-91fc-48a65439c58f
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465472
+          <Target>k__BackingField:
+            rid: 3281971367584465495
+    - rid: 3281971367584465473
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 942fc0da-9df8-43db-b0f9-00ef30283540
+        <Pos>k__BackingField: {x: 11759, y: 9519}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: You a daredevil type who likes super
+          spicy things? Hmm, probably.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 0e33dd71-2002-4872-ad25-d3ba9259d967
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465473
+          <Target>k__BackingField:
+            rid: 3281971367584465474
+    - rid: 3281971367584465474
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 28b71ac6-f7f8-494c-92fa-ae1304a1a1f3
+        <Pos>k__BackingField: {x: 11750, y: 9348}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: That''s funny...you don''t really look
+          like it to me...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 1ea1e881-8de6-43a6-8087-f2c8214dff03
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465474
+          <Target>k__BackingField:
+            rid: 3281971367584465475
+    - rid: 3281971367584465475
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 392d1598-9ec8-49f9-9757-86ff15bb5110
+        <Pos>k__BackingField: {x: 11761, y: 9174}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Nevermind, on your way now, sexy.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: orange
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 5c3f023e-9561-45d1-b5ba-a4f18311da76
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465475
+          <Target>k__BackingField:
+            rid: 3281971367584465495
+    - rid: 3281971367584465476
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 7bb9c187-3c5f-455e-a588-ea5a694e8b86
+        <Pos>k__BackingField: {x: 8872, y: 9788}
+        <Title>k__BackingField: <p>Happiness</p>
+        <RawContent>k__BackingField: '<p>Vik: Oh, I like you more now.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 70d07fe3-3ca7-4047-9ef0-e06616cad7d6
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465476
+          <Target>k__BackingField:
+            rid: 3281971367584465480
+    - rid: 3281971367584465477
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: a09a534b-66c7-4d02-99a4-c34f9fb25b16
+        <Pos>k__BackingField: {x: 9253, y: 9786}
+        <Title>k__BackingField: <p>Anger</p>
+        <RawContent>k__BackingField: '<p>Vik: Oh, you must be full of yourself, huh?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: fd36bda3-06a7-403c-81f7-050895c57047
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465477
+          <Target>k__BackingField:
+            rid: 3281971367584465483
+    - rid: 3281971367584465478
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e2c4c6a2-2fb5-4bf1-a0cb-dd39810c61ea
+        <Pos>k__BackingField: {x: 9623, y: 9785}
+        <Title>k__BackingField: <p>Disgust</p>
+        <RawContent>k__BackingField: '<p>Vik: Ugh, I hate people like you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: f30babe5-ad30-4cd9-8039-8bd775dc4f97
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465478
+          <Target>k__BackingField:
+            rid: 3281971367584465486
+    - rid: 3281971367584465479
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 30c2c3da-e65d-4b07-803d-0aca43966db3
+        <Pos>k__BackingField: {x: 9972, y: 9790}
+        <Title>k__BackingField: <p>Fear</p>
+        <RawContent>k__BackingField: '<p>Vik: Ummm...I don''t know you''re coming
+          on a little strong.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: dd725ebe-7edf-47ee-b47a-f07aaab98042
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465479
+          <Target>k__BackingField:
+            rid: 3281971367584465489
+    - rid: 3281971367584465480
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c03fafe3-4066-4909-a3d8-40da5676c43c
+        <Pos>k__BackingField: {x: 8874, y: 9631}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: You''re good with words. And seem so
+          genuine. </p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: b5300ad1-7db0-4194-9f12-2727c4bf7807
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465480
+          <Target>k__BackingField:
+            rid: 3281971367584465481
+    - rid: 3281971367584465481
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f2844be2-cce3-4fc5-9af0-7bdd70696003
+        <Pos>k__BackingField: {x: 8865, y: 9459}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: And, of course, you''re gorgeous.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: b6297763-6ef0-487b-afb4-39a8490888f8
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465481
+          <Target>k__BackingField:
+            rid: 3281971367584465482
+    - rid: 3281971367584465482
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: ba5f5ffa-b0ad-4c72-91ec-57c9149fd220
+        <Pos>k__BackingField: {x: 8876, y: 9286}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Come see me later, lovely.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 188584b4-9498-4195-99e4-07d7fdec4a34
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465482
+          <Target>k__BackingField:
+            rid: 3281971367584465497
+    - rid: 3281971367584465483
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8b28289e-b568-4fb5-9db7-9624a6cfcb6e
+        <Pos>k__BackingField: {x: 9243, y: 9623}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: No worries. Your insides are dark and
+          ugly, I guess.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 7b5472f1-1c49-4032-afcd-614420f47976
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465483
+          <Target>k__BackingField:
+            rid: 3281971367584465484
+    - rid: 3281971367584465484
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 5b486d23-2800-4cf3-a7a4-62b990bb94b7
+        <Pos>k__BackingField: {x: 9234, y: 9447}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: It''s a shame. I really thought you
+          were pretty on the outside... <em>sighs</em></p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: c57a9f3d-546d-4de7-89d1-bb98929d235e
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465484
+          <Target>k__BackingField:
+            rid: 3281971367584465485
+    - rid: 3281971367584465485
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 7390125d-d087-4ada-9d0a-691fbf071df2
+        <Pos>k__BackingField: {x: 9246, y: 9273}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: That''s all. Come see me later. I''ll
+          let you know if I want to see you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: eaf46424-3827-4db1-8a24-471893ff9ea2
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465485
+          <Target>k__BackingField:
+            rid: 3281971367584465497
+    - rid: 3281971367584465486
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: a90619b8-a72b-4d99-9fd9-fd733d7d4281
+        <Pos>k__BackingField: {x: 9619, y: 9614}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: You are the worst kind of human, I
+          think.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 105bcfd6-f564-4013-a6a0-af55d0cf12f1
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465486
+          <Target>k__BackingField:
+            rid: 3281971367584465487
+    - rid: 3281971367584465487
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1910bccc-a411-439a-b9f0-c7291cd136fd
+        <Pos>k__BackingField: {x: 9610, y: 9443}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: Maybe you''re not as pretty and soft
+          as I thought.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 7664ff25-1238-4cb7-a15a-ddc77dd9c492
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465487
+          <Target>k__BackingField:
+            rid: 3281971367584465488
+    - rid: 3281971367584465488
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 23394e23-4d68-4537-abb8-153b789b9633
+        <Pos>k__BackingField: {x: 9620, y: 9275}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: That''s all. Come back later. Maybe
+          I''ll be able to look at your face in a little bit.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: df1bbaba-5d09-429d-917d-9f7452d90699
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465488
+          <Target>k__BackingField:
+            rid: 3281971367584465497
+    - rid: 3281971367584465489
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 06c29031-8b66-4cc5-865f-0681541c63e3
+        <Pos>k__BackingField: {x: 9980, y: 9626}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: That''s a lot, and I just don''t know
+          you on the inside, you know?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 2b097bfa-d579-42b5-a195-1281ef51de60
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465489
+          <Target>k__BackingField:
+            rid: 3281971367584465490
+    - rid: 3281971367584465490
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 82752b49-cc96-4cc9-980e-2d1c944896f1
+        <Pos>k__BackingField: {x: 9972, y: 9453}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: You are deceptive in your beauty. You
+          kind of scare me.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 41cc8b1f-c9a4-4012-97a5-847a65b0515e
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465490
+          <Target>k__BackingField:
+            rid: 3281971367584465491
+    - rid: 3281971367584465491
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: adeee8d2-fb22-4623-a4f9-5abb34f8f1ff
+        <Pos>k__BackingField: {x: 9982, y: 9278}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Vik: That''s all. On your way now. Come
+          back later when I''ve calmed down a little.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 36b20164-e937-46ec-92ad-a6f590e6fff0
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465491
+          <Target>k__BackingField:
+            rid: 3281971367584465497
+    - rid: 3281971367584465492
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8ae9d056-c7f2-4ec9-894d-29f45d874ea6
+        <Pos>k__BackingField: {x: 9849, y: 10126}
+        <Title>k__BackingField: <p>Error</p>
+        <RawContent>k__BackingField: <p>Error</p>
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: lightBlue
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 77bdce1e-e0b7-453b-8da3-a3a01de6b535
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465492
+          <Target>k__BackingField:
+            rid: 3281971367584465498
+    - rid: 3281971367584465493
+      type: {class: Branch, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 64c54ba6-fefd-438c-9151-0aa37d85abeb
+        <Pos>k__BackingField: {x: 11034, y: 10013}
+        <Conditions>k__BackingField:
+        - rid: 3281971367584465499
+        - rid: 3281971367584465500
+        - rid: 3281971367584465501
+        - rid: 3281971367584465502
+        - rid: 3281971367584465503
+        <colorTheme>k__BackingField: default
+    - rid: 3281971367584465494
+      type: {class: Branch, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f74dcd0d-41ab-4e75-bf02-e4893d06849b
+        <Pos>k__BackingField: {x: 9437, y: 9938}
+        <Conditions>k__BackingField:
+        - rid: 3281971367584465504
+        - rid: 3281971367584465505
+        - rid: 3281971367584465506
+        - rid: 3281971367584465507
+        - rid: 3281971367584465508
+        <colorTheme>k__BackingField: default
+    - rid: 3281971367584465495
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 531f41e8-9b61-4933-a844-cf0d9d7de72a
+        <Pos>k__BackingField: {x: 11291, y: 8972}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465496
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1c124471-ab7a-48bf-af06-4825ef1bdb3b
+        <Pos>k__BackingField: {x: 11939, y: 10181}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465497
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 19d65b34-af81-49d2-9384-60b3f598e956
+        <Pos>k__BackingField: {x: 9512, y: 9076}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465498
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 2a3a8500-5309-4f62-9bc2-4c24cf13f7ed
+        <Pos>k__BackingField: {x: 10202, y: 10133}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465499
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1e8959b5-ffa9-495e-887a-3730563ca200
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "banana buzz"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 6cb6dd70-9755-4156-9736-dd4450ca8093
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465499
+          <Target>k__BackingField:
+            rid: 3281971367584465459
+    - rid: 3281971367584465500
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: dc24089b-9ba6-463e-8133-01ba3dbc0e46
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "golden lemon lime"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 94a80a57-3846-400c-98b2-cbe92961a47f
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465500
+          <Target>k__BackingField:
+            rid: 3281971367584465460
+    - rid: 3281971367584465501
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 49a2fe67-0715-481d-aded-07591e1117f9
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "deadly chocolate fizz"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 3280b9e3-480b-45ff-8ba7-2dc1ef08a2cc
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465501
+          <Target>k__BackingField:
+            rid: 3281971367584465461
+    - rid: 3281971367584465502
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: fc2ae64b-953c-4375-85e0-ddc656bcffe3
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "red hot margarita"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 6c066790-2c14-4a9a-b1d4-a8230d01da12
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465502
+          <Target>k__BackingField:
+            rid: 3281971367584465462
+    - rid: 3281971367584465503
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: c74801f4-391f-4506-8a9b-27a0ef090ed9
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: 
+        <Output>k__BackingField:
+          <Id>k__BackingField: 0dc96426-5014-4fa2-b522-6359d8dc36d0
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465503
+          <Target>k__BackingField:
+            rid: 3281971367584465463
+    - rid: 3281971367584465504
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1782c033-fcd4-4ec6-bddf-78c186d55de8
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "gorgeous"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 21b661c1-800a-43da-9280-7b3ee3e7092e
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465504
+          <Target>k__BackingField:
+            rid: 3281971367584465476
+    - rid: 3281971367584465505
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 27349f3b-dedc-43ee-b113-1dac3ebcb93a
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "never"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 7a8cce2d-628d-4291-b590-9167e16aa9c9
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465505
+          <Target>k__BackingField:
+            rid: 3281971367584465477
+    - rid: 3281971367584465506
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: fe478497-85d0-4294-bc07-f904de728cc6
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "asshole"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 2e5b6bc3-ca6f-4953-834f-90ede8ec159a
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465506
+          <Target>k__BackingField:
+            rid: 3281971367584465478
+    - rid: 3281971367584465507
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: de2187f3-d618-4653-be60-649a5c2a4bb7
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "go"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: b2eb8a30-fbbf-4cb7-a494-a572ea017bcf
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465507
+          <Target>k__BackingField:
+            rid: 3281971367584465479
+    - rid: 3281971367584465508
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: b2abce43-d0db-4b5a-8841-4b863edae945
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: 
+        <Output>k__BackingField:
+          <Id>k__BackingField: afe1adc1-84cd-4b64-8bf0-bbc3da48bcfc
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465508
+          <Target>k__BackingField:
+            rid: 3281971367584465492
+    - rid: 3281971367584465509
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 59f9cd43-edbf-4a47-b163-6b2808f6c8b6
+        <Pos>k__BackingField: {x: 10844, y: 10345}
+        <Title>k__BackingField: <p>Conversation Type</p>
+        <RawContent>k__BackingField: <pre><code>exit = false</code></pre><p>Convo
+          start</p>
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: default
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 68d5c1dc-1278-4270-b0d6-36dbf0a826c1
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465509
+          <Target>k__BackingField:
+            rid: 3281971367584465512
+    - rid: 3281971367584465510
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8a6e7cb5-61fc-47df-bdab-26b7b2f74e7d
+        <Pos>k__BackingField: {x: 10172, y: 10336}
+        <Title>k__BackingField: <p>Exit the Process</p>
+        <RawContent>k__BackingField: <pre><code>exit = true</code></pre>
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: default
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField: []
+    - rid: 3281971367584465511
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 9f7243d3-3c3c-4d87-9b06-c0e839329e2b
+        <Pos>k__BackingField: {x: 12980, y: 9574}
+        <Title>k__BackingField: <p>Error</p>
+        <RawContent>k__BackingField: <p>Error</p>
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: pink
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: e478abb9-ebc7-4588-933f-769997cdf821
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465511
+          <Target>k__BackingField:
+            rid: 3281971367584465522
+    - rid: 3281971367584465512
+      type: {class: Branch, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 2663d3b0-e6bb-4426-8eaa-41beaf8c99eb
+        <Pos>k__BackingField: {x: 10822, y: 9735}
+        <Conditions>k__BackingField:
+        - rid: 3281971367584465523
+        - rid: 3281971367584465524
+        - rid: 3281971367584465525
+        - rid: 3281971367584465526
+        - rid: 3281971367584465527
+        - rid: 3281971367584465528
+        - rid: 3281971367584465529
+        - rid: 3281971367584465530
+        - rid: 3281971367584465531
+        - rid: 3281971367584465532
+        <colorTheme>k__BackingField: default
+    - rid: 3281971367584465513
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: bb8afc9e-73e1-4681-b526-c4249faff25c
+        <Pos>k__BackingField: {x: 10918, y: 9595}
+        <Target>k__BackingField:
+          rid: 3281971367584465455
+    - rid: 3281971367584465514
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f861d25f-6b9b-4301-bcd3-d8ab221f73eb
+        <Pos>k__BackingField: {x: 10567, y: 9591}
+        <Target>k__BackingField:
+          rid: -2
+    - rid: 3281971367584465515
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: d0fc0c72-9846-4044-96b1-9f9600cb5c2f
+        <Pos>k__BackingField: {x: 11561, y: 9591}
+        <Target>k__BackingField:
+          rid: 3281971367584465403
+    - rid: 3281971367584465516
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f931aceb-78bb-4a70-90cd-817321e75c44
+        <Pos>k__BackingField: {x: 12210, y: 9587}
+        <Target>k__BackingField:
+          rid: 3281971367584465456
+    - rid: 3281971367584465517
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1bfc76a7-ba5d-4c35-b307-762a5280271f
+        <Pos>k__BackingField: {x: 9967, y: 9582}
+        <Target>k__BackingField:
+          rid: 3281971367584465533
+    - rid: 3281971367584465518
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 78051291-4a04-410f-a38b-a3e630a2769d
+        <Pos>k__BackingField: {x: 10259, y: 9591}
+        <Target>k__BackingField:
+          rid: 3281971367584465430
+    - rid: 3281971367584465519
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 4b0c9508-223e-439e-83b6-ee1bcf45e25e
+        <Pos>k__BackingField: {x: 11237, y: 9593}
+        <Target>k__BackingField:
+          rid: -2
+    - rid: 3281971367584465520
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 927a343c-2161-475f-8beb-e97279cd47cf
+        <Pos>k__BackingField: {x: 11867, y: 9592}
+        <Target>k__BackingField:
+          rid: -2
+    - rid: 3281971367584465521
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8f634dd5-c58e-419c-b259-f8ef4d851d6d
+        <Pos>k__BackingField: {x: 12570, y: 9587}
+        <Target>k__BackingField:
+          rid: -2
+    - rid: 3281971367584465522
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8453cefd-2457-4b3b-8c6d-f957569b7aa7
+        <Pos>k__BackingField: {x: 13017, y: 9432}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465523
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: ea427b3e-e75d-4ebf-8064-4b3598e83383
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "c"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: ef41b8b0-9cc1-4e07-af88-088fb344a008
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465523
+          <Target>k__BackingField:
+            rid: 3281971367584465517
+    - rid: 3281971367584465524
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: b3efb812-467b-46be-8aef-6ea4f9a882e0
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "kl"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: b9d69acf-ae88-48e2-96e0-b65fd4906683
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465524
+          <Target>k__BackingField:
+            rid: 3281971367584465518
+    - rid: 3281971367584465525
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 7df7948f-7308-4f57-8598-c181abc0889d
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "kr"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 2c42ccc1-a4ea-4f6c-82fe-536998c727fa
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465525
+          <Target>k__BackingField:
+            rid: 3281971367584465514
+    - rid: 3281971367584465526
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: d3ecc01a-d324-4e82-b63a-39dcdf1822df
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "sl"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: d0d33132-5850-4b5c-b155-51368ca72265
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465526
+          <Target>k__BackingField:
+            rid: 3281971367584465513
+    - rid: 3281971367584465527
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e3574ebd-20e2-4f81-916d-ebe80807b8d7
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "sr"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: c25ae948-8c68-4ab6-8dbf-e6381598ee37
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465527
+          <Target>k__BackingField:
+            rid: 3281971367584465519
+    - rid: 3281971367584465528
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 03288efb-c94a-4658-8490-080bb2eeb5ac
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "gl"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: e85cca29-5546-40d3-b2e8-16830fbc9894
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465528
+          <Target>k__BackingField:
+            rid: 3281971367584465515
+    - rid: 3281971367584465529
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 933a056e-2f90-4245-ba25-20241afb3aac
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "gr"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 000c5f5b-7e80-4353-918f-d55c7c606a2a
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465529
+          <Target>k__BackingField:
+            rid: 3281971367584465520
+    - rid: 3281971367584465530
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 9071b18b-a6f7-4e70-9b64-58da5d341c8b
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "il"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 9708aa2f-f31d-4f23-a075-19fe1955b6e5
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465530
+          <Target>k__BackingField:
+            rid: 3281971367584465516
+    - rid: 3281971367584465531
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 7f232aec-6025-485c-8c47-f1361bdd861a
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>conversation_type is "lr"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: ad9050d9-b1e7-4f62-9ba4-3930334e4e70
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465531
+          <Target>k__BackingField:
+            rid: 3281971367584465521
+    - rid: 3281971367584465532
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 580ae497-5854-41cd-8151-14cb62b45918
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: 
+        <Output>k__BackingField:
+          <Id>k__BackingField: b80f3e84-5741-4cd2-b13b-37f6efd9e15b
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465532
+          <Target>k__BackingField:
+            rid: 3281971367584465511
+    - rid: 3281971367584465533
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f7fd0b1c-ebd3-4875-9014-66cfc43df47b
+        <Pos>k__BackingField: {x: 10493, y: 10368}
+        <Title>k__BackingField: <p>Choice Conversation</p>
+        <RawContent>k__BackingField: '<p>Rory: Hey, hold up there. My, you are breathtaking.
+          If I could let people in on loveliness alone, I''d let you slide right
+          through, but alas...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 24bfa2c6-3265-4465-9d58-31755cb23448
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465533
+          <Target>k__BackingField:
+            rid: 3281971367584465536
+    - rid: 3281971367584465534
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1eeaba69-376f-4036-bfc1-097c5364883f
+        <Pos>k__BackingField: {x: 10496, y: 9938}
+        <Title>k__BackingField: <p></p>
+        <RawContent>k__BackingField: '<p>Rory: Incredible. There are some big, big
+          faces on this list, honey-millionaires, techies, and trophies. But, to
+          your mistfortune, none of them look like yours.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 012a8d38-52ac-4e08-aa4f-dc4a3c727af6
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465534
+          <Target>k__BackingField:
+            rid: 3281971367584465537
+    - rid: 3281971367584465535
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e3069bd1-ddf3-4852-8c16-b2eec4b548f2
+        <Pos>k__BackingField: {x: 9806, y: 9383}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<pre><code>show("Rory: Hmm. ",input,". That
+          is my favorite one yet...")</code></pre>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: a055a855-9aa2-4211-97e0-c78c2b08194c
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465535
+          <Target>k__BackingField:
+            rid: 3281971367584465554
+    - rid: 3281971367584465536
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 03b99535-bf5a-4f5d-b1e1-970b9137fd2f
+        <Pos>k__BackingField: {x: 10497, y: 10176}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: Let me get a look at you...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 649d893c-60f9-4d63-8fd5-153825280327
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465536
+          <Target>k__BackingField:
+            rid: 3281971367584465534
+    - rid: 3281971367584465537
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e8d1ab4a-7119-4f8b-ba9d-d7f248ff6f76
+        <Pos>k__BackingField: {x: 9818, y: 9739}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: Why don''t I see you on here, darling?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 9fae3bc1-20ed-444b-9da2-37158eac7492
+          <RawLabel>k__BackingField: <p>You'll let me in. I know you will.</p><pre><code>input
+            = "I will just let you in"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465537
+          <Target>k__BackingField:
+            rid: 3281971367584465535
+        - <Id>k__BackingField: 8836c1fd-eb7b-4fac-8ad5-59fce8fd32ba
+          <RawLabel>k__BackingField: <p>Your boss must've forgot to put me on there.</p><pre><code>input
+            = "My boss forgot"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465537
+          <Target>k__BackingField:
+            rid: 3281971367584465535
+        - <Id>k__BackingField: c4ffafbf-bd73-4aaa-af29-4409d56f8a33
+          <RawLabel>k__BackingField: <p>My dog ate your roster.</p><pre><code>input
+            = "My dog ate it"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465537
+          <Target>k__BackingField:
+            rid: 3281971367584465535
+        - <Id>k__BackingField: 5cbc5403-31c0-4d8b-b368-dedc9962c710
+          <RawLabel>k__BackingField: <p>I had some work done recently.</p><pre><code>input
+            = "Plastic surgery"</code></pre>
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465537
+          <Target>k__BackingField:
+            rid: 3281971367584465535
+    - rid: 3281971367584465538
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 1c1dea45-7bf1-424d-a8d3-3baddc1c0009
+        <Pos>k__BackingField: {x: 9865, y: 8726}
+        <Title>k__BackingField: <p>Disgust</p>
+        <RawContent>k__BackingField: '<p>Rory: As though I would ever entertain the
+          idea. <em>Scoffs</em> </p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: fc5b0a17-3ff2-46bf-942e-17c65f406af0
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465538
+          <Target>k__BackingField:
+            rid: 3281971367584465543
+    - rid: 3281971367584465539
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 16b61845-48b3-43bb-a96b-e0b633487199
+        <Pos>k__BackingField: {x: 10277, y: 8729}
+        <Title>k__BackingField: <p>Fear</p>
+        <RawContent>k__BackingField: '<p>Rory: My boss...he spoke to you?...I could
+          get...Don''t bring him into this, you hear?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: f931fe96-4a79-4448-8ff5-30eb99794b81
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465539
+          <Target>k__BackingField:
+            rid: 3281971367584465542
+    - rid: 3281971367584465540
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 36aef866-ad2d-43c5-b234-64b55b80be47
+        <Pos>k__BackingField: {x: 10681, y: 8724}
+        <Title>k__BackingField: <p>Anger</p>
+        <RawContent>k__BackingField: '<p>Rory: Oh yeah? I''ll just let you right
+          in, huh?</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 7785e5eb-383e-4034-9c5c-406347153f99
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465540
+          <Target>k__BackingField:
+            rid: 3281971367584465549
+    - rid: 3281971367584465541
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 7c864de4-645f-443f-906f-912aa0622be4
+        <Pos>k__BackingField: {x: 11092, y: 8721}
+        <Title>k__BackingField: <p>Happiness</p>
+        <RawContent>k__BackingField: '<p>Rory: Haha! Oh, you''re a hoot huh? You
+          said you looked like this one right here?...Hmm yeah that plastic surgery
+          was a good choice. </p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 2952b8c6-acfd-4205-86c6-75db54be1519
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465541
+          <Target>k__BackingField:
+            rid: 3281971367584465548
+    - rid: 3281971367584465542
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: eb9c250c-98d6-4420-a952-bc5a1c49ffd6
+        <Pos>k__BackingField: {x: 10276, y: 8498}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: Don''t scare me like that okay? You''ve
+          got some nerve, or you''re just ignorant and you came up with that lame
+          excuse thinking it would do no harm.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 2155008b-0522-4249-9a3e-3f68057ad16e
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465542
+          <Target>k__BackingField:
+            rid: 3281971367584465545
+    - rid: 3281971367584465543
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: cfe60fb7-4f8b-4a5e-85b1-dcac9dd2d9b9
+        <Pos>k__BackingField: {x: 9857, y: 8512}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: Even though you''re you''re pitiful,
+          you''re very brave for using that excuse. </p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: c7ff61f4-163e-49db-9acb-2d3a61a02307
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465543
+          <Target>k__BackingField:
+            rid: 3281971367584465544
+    - rid: 3281971367584465544
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 3afd7698-f954-437a-a446-f9ca64d6b839
+        <Pos>k__BackingField: {x: 9839, y: 8287}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: I hope your dog eats you, beautiful.
+          Though, it will be a shame we don''t get to look at you anymore.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: a04256fb-e1ab-4dce-9f07-05204168e7f3
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465544
+          <Target>k__BackingField:
+            rid: 3281971367584465546
+    - rid: 3281971367584465545
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 8f65f05e-5f66-449f-9f73-b806800e5fe0
+        <Pos>k__BackingField: {x: 10284, y: 8289}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: I''ll let you off the hook because
+          you look...like that. Take that however you want it. </p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: bfc3571f-f0ef-4837-98b1-4524c0a86a29
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465545
+          <Target>k__BackingField:
+            rid: 3281971367584465547
+    - rid: 3281971367584465546
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f618604e-d252-4cc7-852c-c9152bfb8706
+        <Pos>k__BackingField: {x: 9837, y: 8055}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: I don''t have the energy for this,
+          so you can come in.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 41979e15-6399-4b37-8755-87b390873667
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465546
+          <Target>k__BackingField:
+            rid: 3281971367584465555
+    - rid: 3281971367584465547
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: fbc580ff-0865-4675-b3d2-e2066af3a387
+        <Pos>k__BackingField: {x: 10266, y: 8051}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: Come on in and don''t bother me again.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: bc3c134b-7e82-42cb-91d4-d12d2ac60ea4
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465547
+          <Target>k__BackingField:
+            rid: 3281971367584465555
+    - rid: 3281971367584465548
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 48c0acae-debf-4537-8e63-f0f7a54f3cd6
+        <Pos>k__BackingField: {x: 11117, y: 8506}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: I admire people that take beauty to
+          their doctor. Of course, I can tell that you''re joking. Though I appreciate
+          a good sense of humor.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: fe60d67f-ada7-49b6-972b-5f961037e7ae
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465548
+          <Target>k__BackingField:
+            rid: 3281971367584465551
+    - rid: 3281971367584465549
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: a0add275-fb14-41cf-99da-9ef4c325475c
+        <Pos>k__BackingField: {x: 10688, y: 8511}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: I wonder what happened to you to make
+          you feel so entitled...</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: 0bdb61b0-bb11-4614-b942-d4480b8c6a72
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465549
+          <Target>k__BackingField:
+            rid: 3281971367584465550
+    - rid: 3281971367584465550
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: a6ff052a-a0ca-44e5-93fb-9f60222ee1e1
+        <Pos>k__BackingField: {x: 10668, y: 8281}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: Perhaps being as beautiful as you
+          are got you a first-class ticket to anywhere you wanted to be. No matter.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: a406e17c-b5f3-489c-b36d-96e36f1d538c
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465550
+          <Target>k__BackingField:
+            rid: 3281971367584465552
+    - rid: 3281971367584465551
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: f33bdace-217e-425a-8df0-f9c132b6b5cd
+        <Pos>k__BackingField: {x: 11113, y: 8283}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: I almost believed you for a moment.
+          You should tell that story to all the boring folks inside.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: c45d4566-6605-4b93-81b9-48fff8b60ce5
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465551
+          <Target>k__BackingField:
+            rid: 3281971367584465553
+    - rid: 3281971367584465552
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 423b10ce-134d-4fb6-ae66-000078bd2cc5
+        <Pos>k__BackingField: {x: 10667, y: 8049}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: You can reflect on that as you suffer
+          from the atrocities of all the people inside. Now, go on! It won''t be
+          as great as you thought, I can assure you.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: d92e424b-9c28-4ccc-b4f5-64e3ca526c8a
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465552
+          <Target>k__BackingField:
+            rid: 3281971367584465555
+    - rid: 3281971367584465553
+      type: {class: Element, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: ab1f27dd-c8c3-4b36-ae95-4f0b44877b63
+        <Pos>k__BackingField: {x: 11100, y: 8045}
+        <Title>k__BackingField: 
+        <RawContent>k__BackingField: '<p>Rory: Go on in. You''re cool.</p>'
+        <RuntimeContent>k__BackingField: 
+        <ColorTheme>k__BackingField: cyan
+        <Components>k__BackingField: []
+        <Attributes>k__BackingField: []
+        <cover>k__BackingField:
+          <type>k__BackingField: 0
+          <filePath>k__BackingField: 
+        <Outputs>k__BackingField:
+        - <Id>k__BackingField: c97e81ba-6f4b-42d9-84dd-a64cc91fafb0
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465553
+          <Target>k__BackingField:
+            rid: 3281971367584465555
+    - rid: 3281971367584465554
+      type: {class: Branch, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: 559f68f5-3e34-4e57-984f-d3daccebb107
+        <Pos>k__BackingField: {x: 10424, y: 9050}
+        <Conditions>k__BackingField:
+        - rid: 3281971367584465556
+        - rid: 3281971367584465557
+        - rid: 3281971367584465558
+        - rid: 3281971367584465559
+        <colorTheme>k__BackingField: default
+    - rid: 3281971367584465555
+      type: {class: Jumper, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: de43d28a-86f6-44d5-a4ff-2dfa41a74357
+        <Pos>k__BackingField: {x: 10486, y: 7814}
+        <Target>k__BackingField:
+          rid: 3281971367584465510
+    - rid: 3281971367584465556
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: e693739a-8621-4787-9038-312647e7e618
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "My dog ate it"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 6efa60ad-148f-4234-90f0-f9afba374fe9
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465556
+          <Target>k__BackingField:
+            rid: 3281971367584465538
+    - rid: 3281971367584465557
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: b5bb9de4-035b-4964-9604-bdead53c5413
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "My boss forgot"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: ab2ecf39-6376-4611-ba5d-73031cad9f01
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465557
+          <Target>k__BackingField:
+            rid: 3281971367584465539
+    - rid: 3281971367584465558
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: bef94a4c-3207-404a-8380-0b266bd85ddc
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: <pre><code>input is "I will just let you in"</code></pre>
+        <Output>k__BackingField:
+          <Id>k__BackingField: 16b207b8-3a2e-4503-999a-5208f993fed5
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465558
+          <Target>k__BackingField:
+            rid: 3281971367584465540
+    - rid: 3281971367584465559
+      type: {class: Condition, ns: Arcweave.Project, asm: Assembly-CSharp}
+      data:
+        <Id>k__BackingField: fca92629-8b73-4d5a-b116-4e182dc034cb
+        <Pos>k__BackingField: {x: 0, y: 0}
+        <Script>k__BackingField: 
+        <Output>k__BackingField:
+          <Id>k__BackingField: 9c52d37a-f601-421f-8ee1-82e25e101791
+          <RawLabel>k__BackingField: 
+          <RuntimeLabel>k__BackingField: 
+          <Source>k__BackingField:
+            rid: 3281971367584465559
+          <Target>k__BackingField:
+            rid: 3281971367584465541
