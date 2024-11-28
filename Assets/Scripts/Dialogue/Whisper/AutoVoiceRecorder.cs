@@ -25,6 +25,8 @@ namespace Dialogue.Whisper
 
         private void OnEnable()
         {
+            _isSpeaking = false;
+
             StartMic();
         }
 
