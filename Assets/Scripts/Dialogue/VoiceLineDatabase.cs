@@ -39,6 +39,7 @@ namespace Dialogue
 
         private List<(string, AudioClip)> GatherFilesInDirectory(string directory, string filePath)
         {
+            #if UNITY_EDITOR
             var files = Directory.GetFiles(directory, "*.mp3");
             var output = new List<(string, AudioClip)>();
             
@@ -60,6 +61,9 @@ namespace Dialogue
             }
             
             return output;
+            #else
+            return new List<(string, AudioClip)>();
+            #endif
         }
         
         public AudioClip GetVoiceLine(string key)
