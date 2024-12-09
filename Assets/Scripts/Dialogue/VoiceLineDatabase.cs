@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
@@ -15,6 +16,7 @@ namespace Dialogue
         {
             #if UNITY_EDITOR
             var fullFilePath = Path.Combine(Application.dataPath, filePath);
+            _voiceLines.Clear();
             Debug.Log($"Gathering voicelines from {fullFilePath}");
             
             // Verify that the directory exists
@@ -24,21 +26,40 @@ namespace Dialogue
                 Debug.Log($"Created directory {fullFilePath}");
             }
             
+            var files = GatherFilesInDirectory(fullFilePath, filePath);
+            foreach (var (key, value) in files)
+            {
+                _voiceLines.Add(key, value);
+            }
             
-            // Load all audio clips from the directory
-            var files = Directory.GetFiles(fullFilePath, "*.mp3");
+            #else
+            Debug.LogError("This method is only available in the Unity Editor");
+            #endif
+        }
+
+        private List<(string, AudioClip)> GatherFilesInDirectory(string directory, string filePath)
+        {
+            var files = Directory.GetFiles(directory, "*.mp3");
+            var output = new List<(string, AudioClip)>();
             
-            _voiceLines.Clear();
+            // Get all files from subdirectories
+            var subDirectories = Directory.GetDirectories(directory);
+            foreach (var subDirectory in subDirectories)
+            {
+                output.AddRange(GatherFilesInDirectory(subDirectory, filePath + "/" + Path.GetFileName(subDirectory)));
+            }
+            
+            // Add all files in the current directory
             foreach (var file in files)
             {
                 var fileName = Path.GetFileNameWithoutExtension(file);
                 var audioClipPath = Path.Combine("Assets", filePath, fileName + ".mp3");
+                Debug.Log($"Adding {audioClipPath}");
                 var audioClip = UnityEditor.AssetDatabase.LoadAssetAtPath<AudioClip>(audioClipPath);
-                _voiceLines.Add(fileName, audioClip);
+                output.Add((fileName, audioClip));
             }
-            #else
-            Debug.LogError("This method is only available in the Unity Editor");
-            #endif
+            
+            return output;
         }
         
         public AudioClip GetVoiceLine(string key)

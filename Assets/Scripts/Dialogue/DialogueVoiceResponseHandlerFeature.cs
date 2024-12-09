@@ -1,7 +1,5 @@
-﻿using Dialogue.Whisper;
-using Oculus.Voice.Dictation;
+﻿using Oculus.Voice.Dictation;
 using UnityEngine;
-using Whisper;
 
 namespace Dialogue
 {
@@ -29,14 +27,22 @@ namespace Dialogue
         {
             if (!_playerResponding) return;
             
-            var responseIndex = _playerResponses.Responses.FindIndex(r => response.ToLower().Contains(r.Text.ToLower()));
+            var responseIndex = _playerResponses.Responses.FindIndex(r => GetPlainText(response).Contains(GetPlainText(r.Text)));
             if (responseIndex == -1)
             {
+                Debug.LogWarning("Voice response not found: " + response + " - please try again");
+                _voiceRecorder.Deactivate();
                 _voiceRecorder.Activate();
                 return;
             }
             
+            Debug.Log("Voice response found: " + response);
             _dialogueManager.SelectOption(responseIndex);
+        }
+
+        private string GetPlainText(string original)
+        {
+            return original.Replace(".", "").Replace(",", "").ToLower();
         }
     }
 }

@@ -46,7 +46,7 @@ namespace Arcweave
             
             currentElement.RunContentScript();
             dialogueLine.Text = element.RuntimeContent;
-            dialogueLine.Label = element.Title;
+            dialogueLine.Label = element.Title.Replace("<p>", "").Replace("</p>", "");
             GetSpeaker(dialogueLine);
             lines.Add(dialogueLine);
 

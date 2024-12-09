@@ -20,16 +20,28 @@ namespace Dialogue
         {
             if (dialogueLine.Label.IsNullOrWhitespace() || !_voiceLineDatabase.HasVoiceLine(dialogueLine.Label))
             {
-                Debug.LogWarning("No voice clip found for dialogue line " + dialogueLine);
+                Debug.LogWarning("No voice clip found for dialogue line " + dialogueLine.Label);
                 return;
             }
             
             var clip = _voiceLineDatabase.GetVoiceLine(dialogueLine.Label);
             
-            _audioSource.PlayOneShot(clip);
-            if (_continueAfterEnd) StartCoroutine(ContinueAfterDelay(clip.length));
+            _audioSource.Stop();
+            _audioSource.clip = clip;
+            _audioSource.Play();
+            
+            if (_continueAfterEnd)
+            {
+                StopAllCoroutines(); 
+                StartCoroutine(ContinueAfterDelay(clip.length));
+            }
         }
-        
+
+        protected override void OnEndNPCResponse()
+        {
+            _audioSource.Stop();
+        }
+
         private IEnumerator ContinueAfterDelay(float delay)
         {
             yield return new WaitForSeconds(delay);
