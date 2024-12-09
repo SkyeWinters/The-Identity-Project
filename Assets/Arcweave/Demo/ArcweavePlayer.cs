@@ -46,6 +46,7 @@ namespace Arcweave
             
             currentElement.RunContentScript();
             dialogueLine.Text = element.RuntimeContent;
+            dialogueLine.Label = element.Title;
             GetSpeaker(dialogueLine);
             lines.Add(dialogueLine);
 

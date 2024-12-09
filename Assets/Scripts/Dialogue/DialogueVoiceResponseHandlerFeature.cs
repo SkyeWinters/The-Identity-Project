@@ -1,4 +1,5 @@
 ﻿using Dialogue.Whisper;
+using Oculus.Voice.Dictation;
 using UnityEngine;
 using Whisper;
 
@@ -6,34 +7,22 @@ namespace Dialogue
 {
     public class DialogueVoiceResponseHandlerFeature : DialogueFeatureBase
     {
-        [SerializeField] private WhisperManager _whisper;
-        [SerializeField] private AutoVoiceRecorder _voiceRecorder;
+        [SerializeField] private AppDictationExperience _voiceRecorder;
         
         private PlayerResponseOptions _playerResponses;
         private bool _playerResponding;
-        
-        private void Start()
-        {
-            _voiceRecorder.OnRecordStop += OnRecordStop;
-            _voiceRecorder.TurnOff();
-        }
-        
-        private void OnDestroy()
-        {
-            _voiceRecorder.OnRecordStop -= OnRecordStop;
-        }
         
         protected override void OnStartPlayerResponse(PlayerResponseOptions playerResponses)
         {
             _playerResponses = playerResponses;
             _playerResponding = true;
-            _voiceRecorder.TurnOn();
+            _voiceRecorder.Activate();
         }
         
         protected override void OnEndPlayerResponse(PlayerResponse playerResponse)
         {
             _playerResponding = false;
-            _voiceRecorder.TurnOff();
+            _voiceRecorder.Deactivate();
         }
 
         public void ProcessVoiceResponse(string response)
@@ -41,27 +30,13 @@ namespace Dialogue
             if (!_playerResponding) return;
             
             var responseIndex = _playerResponses.Responses.FindIndex(r => response.ToLower().Contains(r.Text.ToLower()));
-            if (responseIndex == -1) return;
-            
-            _dialogueManager.SelectOption(responseIndex);
-        }
-        
-        private async void OnRecordStop(AudioClip audioRecorded)
-        {
-            var data = new float[audioRecorded.samples];
-            audioRecorded.GetData(data, 0);
-            var timer = Time.realtimeSinceStartup;
-            var response = await _whisper.GetTextAsync(data, audioRecorded.frequency, audioRecorded.channels);
-            Debug.Log($"Response time: {Time.realtimeSinceStartup - timer}");
-            if (response == null)
+            if (responseIndex == -1)
             {
-                Debug.Log("No response from Whisper");
+                _voiceRecorder.Activate();
                 return;
             }
-
-            var currentResponse = response.Result;
-            Debug.Log($"Response: {currentResponse }");
-            ProcessVoiceResponse(currentResponse );
+            
+            _dialogueManager.SelectOption(responseIndex);
         }
     }
 }

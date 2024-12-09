@@ -18,7 +18,7 @@ namespace Dialogue
         public string Text;
         public string Speaker;
         public Emotion EmotionType;
-        public AudioClip Voice;
+        public string Label;
 
         public override string ToString()
         {
